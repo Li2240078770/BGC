@@ -1,0 +1,115 @@
+LOCUS       k127_9940               2322 bp    DNA              UNK 01-JAN-1980
+DEFINITION  k127_9940 flag=1 multi=3.0000 len=2322.
+ACCESSION   k127_9940
+VERSION     k127_9940
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  .
+            .
+COMMENT     ##antiSMASH-Data-START##
+            Version     :: 8.0.4
+            Run date    :: 2025-10-16 16:41:49
+            NOTE :: This is a single region extracted from a larger record!
+            Orig. start :: 0
+            Orig. end   :: 2322
+            ##antiSMASH-Data-END##
+FEATURES             Location/Qualifiers
+     region          1..2322
+                     /candidate_cluster_numbers="1"
+                     /contig_edge="True"
+                     /product="arylpolyene"
+                     /region_number="1"
+                     /rules="(APE_KS1 or APE_KS2)"
+                     /tool="antismash"
+     cand_cluster    1..2322
+                     /candidate_cluster_number="1"
+                     /contig_edge="True"
+                     /detection_rules="(APE_KS1 or APE_KS2)"
+                     /kind="single"
+                     /product="arylpolyene"
+                     /protoclusters="1"
+                     /tool="antismash"
+     protocluster    1..2322
+                     /aStool="rule-based-clusters"
+                     /category="PKS"
+                     /contig_edge="True"
+                     /core_location="[2:389](-)"
+                     /cutoff="20000"
+                     /detection_rule="(APE_KS1 or APE_KS2)"
+                     /neighbourhood="20000"
+                     /product="arylpolyene"
+                     /protocluster_number="1"
+                     /tool="antismash"
+     proto_core      complement(3..389)
+                     /aStool="rule-based-clusters"
+                     /tool="antismash"
+                     /cutoff="20000"
+                     /detection_rule="(APE_KS1 or APE_KS2)"
+                     /neighbourhood="20000"
+                     /product="arylpolyene"
+                     /protocluster_number="1"
+     CDS             complement(3..389)
+                     /gene_functions="biosynthetic (rule-based-clusters)
+                     arylpolyene: APE_KS1"
+                     /gene_functions="biosynthetic-additional
+                     (rule-based-clusters) ketoacyl-synt"
+                     /gene_kind="biosynthetic"
+                     /locus_tag="ctg4421_1"
+                     /sec_met_domain="ketoacyl-synt (E-value: 1.5e-12, bitscore:
+                     34.7, seeds: 77, tool: rule-based-clusters)"
+                     /sec_met_domain="APE_KS1 (E-value: 9.3e-25, bitscore: 74.2,
+                     seeds: 15, tool: rule-based-clusters)"
+                     /transl_table=11
+                     /translation="MQRVVITGAGLISCIGNDLATVSESLQQGKSGLVFNPIYQVKGFK
+                     ACVSGSIDDDNLDTSHIDRKLKRFLSKASLYAYLSALQAIEQAGLSLTDIAHNTIIGVV
+                     AGSGGASSADVAAAVDAMREKGLRG"
+     CDS             692..1609
+                     /locus_tag="ctg4421_2"
+                     /transl_table=11
+                     /translation="MSASTSISRRVFEPLGHKLAQLSAKDTIQNKPLADIDFDSLQQAL
+                     SNDKNAFHEHIPKLSKKLLGKTPFGSYSKMATSLIPKAIFDKATDAVFSQVGKLSQNWA
+                     NFDLARDGRFKDTLVASERQALARSIGDQNRALATLGGLSNLAGLPGILVDTMWLLAVC
+                     LRTIFQISAIYDRPLTGQQGIAIAYEILAKVDLNKLQEKQTLLAGLGIFEAMTDQSIEE
+                     YRTAVLAEEDSQSAMGILTKLEELSTQFNINIEQFNFGFLHKVIPLTAVGLGTAYNNII
+                     INEVIEIAMSVFAPAPKLTHMTEE"
+ORIGIN
+        1 acaccgcgca agcctttttc gcgcattgca tcaaccgctg ccgccacatc ggcactcgat
+       61 gccccacccg aacctgctac cacaccgata atagtgttat gagcaatatc tgttaatgac
+      121 aatcctgctt gctcgattgc ttgtagcgca cttaaatagg cgtataaact ggcttttgat
+      181 aaaaagcgtt taagtttgcg atcgatatgc gaagtatcta ggttatcgtc atcaatacta
+      241 cctgagacac aggctttgaa gccttttact tgataaattg gattaaatac caagcccgat
+      301 ttgccttgct gtagcgattc actgactgtg gctaagtcat taccaataca cgagataagt
+      361 ccagcccctg tgattacaac gcgctgcata taccattcct tttggtttaa tcaattgatg
+      421 ataaatatca cgctattgta cccctctgaa tttcacctgc ctagtttttc cccaaaaatg
+      481 ttacaaaata tttcttagac cacgactatg gttagttatg ttgtcttaat ccaatatagc
+      541 tacacgcaca acattcaact aaatcgacaa aagatatcat tgtgtaacgt ctctttacgc
+      601 attaaagttg aaaagtgcgg tcactttctt tacgctgttt tactacgaca gtatttccca
+      661 ataaaaaagc ataatattaa ggataactct catgtcagcc tccacttcta ttagccgccg
+      721 tgtctttgaa ccgctaggtc ataaattagc acaactgagc gcaaaagata cgatacaaaa
+      781 caaaccatta gcggatattg attttgatag ccttcaacaa gcgttatcaa atgataaaaa
+      841 tgcgtttcat gagcatattc ccaaactatc aaaaaaacta cttggtaaaa ccccatttgg
+      901 cagctatagc aaaatggcaa cctcactaat ccccaaggcg atttttgata aagcaacgga
+      961 tgcggttttt tcccaagtcg gtaaactgtc gcaaaattgg gcgaattttg atttggcgcg
+     1021 tgatgggcgt tttaaagaca ctttggttgc tagtgagcga caagccctag ctcgcagtat
+     1081 tggcgatcaa aaccgtgctt tagctacctt gggtggactt agtaatttgg cgggtttgcc
+     1141 cggtattttg gtagatacaa tgtggttgtt ggcggtgtgt ttgcggacga ttttccaaat
+     1201 cagtgcaatc tatgaccgtc cgttgacggg acaacaaggt atcgccatcg cttatgaaat
+     1261 tttagctaaa gtggatctca ataaattgca agaaaagcaa actttgctgg caggcttggg
+     1321 tatatttgaa gcgatgaccg accagtcgat tgaagagtat agaacggcag tacttgccga
+     1381 agaagacagc caatcagcga tgggcatatt aaccaaacta gaagaactat cgacgcagtt
+     1441 taatattaac attgagcagt ttaatttcgg ttttttacat aaagtcattc cactcactgc
+     1501 ggttggtttg ggtacggctt acaacaatat tattatcaat gaagtgattg aaattgcgat
+     1561 gtcggtattt gcccccgcgc caaagttgac ccatatgact gaagaataat cttgcgctca
+     1621 tataacaagg taaaagctag ctgtctggct tttgcctttt ttattagttg tagcgagtgc
+     1681 ttattaattt aaggctagtt acgataaagt tcgttacttt aagtcatgtt acacaaactt
+     1741 ttacacaacc cgtcagcaac gtcacatttt tagttatcaa tatcaacgtt attcaccaaa
+     1801 cctaaaaaga ctaacccgct taaatttggc aaaatagctt taacaacgga tgacaagctt
+     1861 aataaccaat aacgatgata accccaataa ataaaaataa aatgtcagta catcacgttg
+     1921 ttaatttaaa aaaattataa aaaaaataag aaatttaaaa ttacaattat ttaaaatcac
+     1981 catcattaaa ttgaattttt tggaatcatt gaataacaac aataaataat aactgagcta
+     2041 gaaccgatgc gttgactttt aaccgataag tttcttaagg ttttcaaggt tagcgcattg
+     2101 gttcttttag ttttagtctt tttcatttta gtctgttgtg atgcaattca cagtaggctt
+     2161 gatacctggt atgcttgata agcacgatat ctgataattt accttcccct acttttctga
+     2221 aatttttcca aaaatcccca tttacattat ccatctgtat tttctatgtg attttttagt
+     2281 tgataaaacc aacaaaaatc tctataatac gctgtcctaa aa
+//

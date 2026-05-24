@@ -1,0 +1,152 @@
+LOCUS       k127_13325              1023 bp    DNA              UNK 01-JAN-1980
+DEFINITION  k127_13325 flag=1 multi=2.0000 len=1023.
+ACCESSION   k127_13325
+VERSION     k127_13325
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  .
+            .
+COMMENT     ##antiSMASH-Data-START##
+            Version     :: 8.0.4
+            Run date    :: 2025-10-15 05:47:40
+            NOTE :: This is a single region extracted from a larger record!
+            Orig. start :: 0
+            Orig. end   :: 1023
+            ##antiSMASH-Data-END##
+FEATURES             Location/Qualifiers
+     region          1..1023
+                     /candidate_cluster_numbers="1"
+                     /contig_edge="True"
+                     /product="T1PKS"
+                     /region_number="1"
+                     /rules="cds(PKS_AT and (PKS_KS or ene_KS or mod_KS or
+                     hyb_KS or itr_KS or tra_KS))"
+                     /tool="antismash"
+     cand_cluster    1..1023
+                     /candidate_cluster_number="1"
+                     /contig_edge="True"
+                     /detection_rules="cds(PKS_AT and (PKS_KS or ene_KS or
+                     mod_KS or hyb_KS or itr_KS or tra_KS))"
+                     /kind="single"
+                     /product="T1PKS"
+                     /protoclusters="1"
+                     /tool="antismash"
+     protocluster    1..1023
+                     /aStool="rule-based-clusters"
+                     /category="PKS"
+                     /contig_edge="True"
+                     /core_location="[2:1022](+)"
+                     /cutoff="20000"
+                     /detection_rule="cds(PKS_AT and (PKS_KS or ene_KS or mod_KS
+                     or hyb_KS or itr_KS or tra_KS))"
+                     /neighbourhood="20000"
+                     /product="T1PKS"
+                     /protocluster_number="1"
+                     /tool="antismash"
+     proto_core      3..1022
+                     /aStool="rule-based-clusters"
+                     /tool="antismash"
+                     /cutoff="20000"
+                     /detection_rule="cds(PKS_AT and (PKS_KS or ene_KS or mod_KS
+                     or hyb_KS or itr_KS or tra_KS))"
+                     /neighbourhood="20000"
+                     /product="T1PKS"
+                     /protocluster_number="1"
+     CDS             3..1022
+                     /NRPS_PKS="Domain: PKS_KS(Modular-KS) (1-149). E-value:
+                     2.6e-58. Score: 189.8. Matches aSDomain:
+                     nrpspksdomains_ctg2434_1_PKS_KS.1"
+                     /gene_functions="biosynthetic (rule-based-clusters) T1PKS:
+                     mod_KS"
+                     /gene_functions="biosynthetic (rule-based-clusters) T1PKS:
+                     PKS_AT"
+                     /gene_kind="biosynthetic"
+                     /locus_tag="ctg2434_1"
+                     /sec_met_domain="mod_KS (E-value: 2.2e-60, bitscore: 190.7,
+                     seeds: 217, tool: rule-based-clusters)"
+                     /sec_met_domain="PKS_AT (E-value: 1e-23, bitscore: 70.2,
+                     seeds: 1682, tool: rule-based-clusters)"
+                     /transl_table=11
+                     /translation="MNPEAQEDVLRRAYADAGVNPQDVDYIEAHGTGTILGDPIEASAL
+                     GRVLGVGRGDDTPILLGSAKTNIGHSESAAGVVGLIKVIQAMRNDVIPANINYTAPNRY
+                     IDFEAERLEVVEDPREWPEYSGRKIAGVSGFGFGGTNAHVVLTDYRGTPVEREPQLSTE
+                     MVALPVSGLLPSRRARAAALLADFIEAEKPALVDVARTVARRNHSRSRAVVVASSTEEA
+                     VKRLRQVAEGKVSVGIAAADSPQVPGPVFVYSGFGSQYRKMAKDMIALSPQFKARLEEL
+                     DKIVDFESGWSIMDIVNDDAQTYDTETAQVAITAIQIAVTDLLASFGVRPAGVMGMSMG
+                     "
+     aSDomain        6..449
+                     /aSDomain="PKS_KS"
+                     /aSTool="nrps_pks_domains"
+                     /database="nrpspksdomains.hmm"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksdomains_ctg2434_1_PKS_KS.1"
+                     /domain_subtypes="Modular-KS"
+                     /evalue="2.60E-58"
+                     /label="ctg2434_1_PKS_KS.1"
+                     /locus_tag="ctg2434_1"
+                     /protein_end="149"
+                     /protein_start="1"
+                     /score="189.8"
+                     /tool="antismash"
+                     /translation="NPEAQEDVLRRAYADAGVNPQDVDYIEAHGTGTILGDPIEASALG
+                     RVLGVGRGDDTPILLGSAKTNIGHSESAAGVVGLIKVIQAMRNDVIPANINYTAPNRYI
+                     DFEAERLEVVEDPREWPEYSGRKIAGVSGFGFGGTNAHVVLTDY"
+     CDS_motif       78..125
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg2434_1_0001"
+                     /evalue="4.30E-05"
+                     /label="PKSI-KS_m5"
+                     /locus_tag="ctg2434_1"
+                     /protein_end="41"
+                     /protein_start="25"
+                     /score="15.2"
+                     /tool="antismash"
+                     /translation="YIEAHGTGTILGDPIE"
+     CDS_motif       186..230
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg2434_1_0002"
+                     /evalue="4.50E-04"
+                     /label="PKSI-KS_m6"
+                     /locus_tag="ctg2434_1"
+                     /protein_end="76"
+                     /protein_start="61"
+                     /score="12.6"
+                     /tool="antismash"
+                     /translation="GSAKTNIGHSESAAG"
+     CDS_motif       750..803
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg2434_1_0003"
+                     /evalue="9.00E-04"
+                     /label="PKSI-AT-mM_m1"
+                     /locus_tag="ctg2434_1"
+                     /protein_end="267"
+                     /protein_start="249"
+                     /score="12.1"
+                     /tool="antismash"
+                     /translation="VFVYSGFGSQYRKMAKDM"
+ORIGIN
+        1 ccccgaaccc ggaagcgcag gaagatgtgc tgcgccgcgc ctatgccgat gcgggcgtga
+       61 atccgcagga cgtggactat atcgaagcgc acggcactgg cactatcttg ggcgatccga
+      121 tcgaggcctc tgcattgggg cgtgtgctcg gcgtggggcg cggggacgat actcctattt
+      181 tgctgggatc tgccaaaacc aatattggcc actccgaatc cgccgcgggt gtggtgggcc
+      241 tcatcaaggt catccaggca atgcgcaatg atgtgattcc ggcgaatatc aactacacgg
+      301 cgccgaaccg ctatatcgat ttcgaagcag agcgcctaga ggtagtcgag gatccgcgcg
+      361 agtggcccga atattccggc cgcaagattg ctggcgtatc cggttttggc ttcggtggca
+      421 ccaatgcaca cgtcgtgctc accgattacc gcggcacccc tgtcgagcgc gagccgcagc
+      481 tttccacgga aatggtcgcg ttgccggttt ctggcctctt gccatcgcgc cgggcacgcg
+      541 ctgcggccct gttggcggac ttcattgagg cggaaaagcc cgcgcttgtc gacgtcgccc
+      601 gtaccgtcgc ccgccgcaat cactcccgct ctcgcgccgt cgtggtggct agctccaccg
+      661 aggaagcagt caagcgcttg cgtcaggtgg ccgagggcaa ggtttccgtg ggaattgccg
+      721 ctgcggattc cccgcaggtg ccgggtccgg tatttgtgta ctccggattt ggctctcagt
+      781 accgcaagat ggccaaggac atgattgcgc tctcgccaca gttcaaggcc cgcttggaag
+      841 agctagataa aatcgtggac tttgagtccg ggtggtccat catggacatt gtcaacgatg
+      901 atgcgcaaac atatgacacc gagaccgccc aggtggccat taccgctatc cagattgcag
+      961 tgacggactt gctcgcctcc tttggtgtgc gccctgccgg tgtgatgggc atgtccatgg
+     1021 gcg
+//

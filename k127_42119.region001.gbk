@@ -1,0 +1,143 @@
+LOCUS       k127_42119              2103 bp    DNA              UNK 01-JAN-1980
+DEFINITION  k127_42119 flag=1 multi=5.0000 len=2103.
+ACCESSION   k127_42119
+VERSION     k127_42119
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  .
+            .
+COMMENT     ##antiSMASH-Data-START##
+            Version     :: 8.0.4
+            Run date    :: 2025-10-16 01:05:46
+            NOTE :: This is a single region extracted from a larger record!
+            Orig. start :: 0
+            Orig. end   :: 2103
+            ##antiSMASH-Data-END##
+FEATURES             Location/Qualifiers
+     region          1..2103
+                     /candidate_cluster_numbers="1"
+                     /contig_edge="True"
+                     /product="ectoine"
+                     /region_number="1"
+                     /rules="ectoine_synt"
+                     /tool="antismash"
+     cand_cluster    1..2103
+                     /candidate_cluster_number="1"
+                     /contig_edge="True"
+                     /detection_rules="ectoine_synt"
+                     /kind="single"
+                     /product="ectoine"
+                     /protoclusters="1"
+                     /tool="antismash"
+     protocluster    1..2103
+                     /aStool="rule-based-clusters"
+                     /category="other"
+                     /contig_edge="True"
+                     /core_location="[1624:2026](+)"
+                     /cutoff="20000"
+                     /detection_rule="ectoine_synt"
+                     /neighbourhood="5000"
+                     /product="ectoine"
+                     /protocluster_number="1"
+                     /tool="antismash"
+     proto_core      1625..2026
+                     /aStool="rule-based-clusters"
+                     /tool="antismash"
+                     /cutoff="20000"
+                     /detection_rule="ectoine_synt"
+                     /neighbourhood="5000"
+                     /product="ectoine"
+                     /protocluster_number="1"
+     CDS             2..340
+                     /locus_tag="ctg591_1"
+                     /transl_table=11
+                     /translation="MPPSRPDTLFVWQVAVDSSMRGQGLALRMLLALTARVAREYGVRY
+                     METTISPDNGASQALFKRAFDRLDANCTTRTLFARDTHFAGQHEDEVLYRAGPFTVSHL
+                     EEELKEHA"
+     CDS             337..1614
+                     /NRPS_PKS="Domain: Aminotran_3 (21-359). E-value: 1.8e-75.
+                     Score: 246.0. Matches aSDomain:
+                     nrpspksdomains_ctg591_2_Aminotran_3.1"
+                     /gene_functions="biosynthetic-additional
+                     (rule-based-clusters) Aminotran_3"
+                     /gene_kind="biosynthetic-additional"
+                     /locus_tag="ctg591_2"
+                     /sec_met_domain="Aminotran_3 (E-value: 4.1e-83, bitscore:
+                     266.9, seeds: 13, tool: rule-based-clusters)"
+                     /transl_table=11
+                     /translation="MKTFELNESRVRSYCRSFPVVFKQAQGAELVTQDGKRYIDFLAGA
+                     GTLNYGHNHPVLKQALLEYIESDGITHGLDMYTEAKERFLEPFNRLILEPRGMGDYRLQ
+                     YSGPTGTNADEAAMKLARKVTGRNNIISFTNGFHGCSIGALAATGNQHHRGGSGIGLSD
+                     VSRMPYANYFGDKTNTIGMMDKLLSDPSSGIDKPAAVIVEVVQGEGGLNTASAEWMRKL
+                     EKLCRKHEMLLIVDDIQAGCGRTGTFFSFEEMGIQPDIVTLSKSLSGYGLPFAMVLLRQ
+                     ELDQWKPGEHNGTFRGNNHAFVTAAAAVEHFWQNNAFANSVKAKGKRIADGMQRIIRRH
+                     GPDSLFLKGRGMMTGISCPDGEIAAAVCRHAFENGLVIETSGAHSEVVKCLCPLIISDE
+                     QIDKALSILDKAFAAVMSEQTENQAS"
+     aSDomain        400..1413
+                     /aSDomain="Aminotran_3"
+                     /aSTool="nrps_pks_domains"
+                     /database="nrpspksdomains.hmm"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksdomains_ctg591_2_Aminotran_3.1"
+                     /evalue="1.80E-75"
+                     /label="ctg591_2_Aminotran_3.1"
+                     /locus_tag="ctg591_2"
+                     /protein_end="359"
+                     /protein_start="21"
+                     /score="246.0"
+                     /tool="antismash"
+                     /translation="FKQAQGAELVTQDGKRYIDFLAGAGTLNYGHNHPVLKQALLEYIE
+                     SDGITHGLDMYTEAKERFLEPFNRLILEPRGMGDYRLQYSGPTGTNADEAAMKLARKVT
+                     GRNNIISFTNGFHGCSIGALAATGNQHHRGGSGIGLSDVSRMPYANYFGDKTNTIGMMD
+                     KLLSDPSSGIDKPAAVIVEVVQGEGGLNTASAEWMRKLEKLCRKHEMLLIVDDIQAGCG
+                     RTGTFFSFEEMGIQPDIVTLSKSLSGYGLPFAMVLLRQELDQWKPGEHNGTFRGNNHAF
+                     VTAAAAVEHFWQNNAFANSVKAKGKRIADGMQRIIRRHGPDSLFLKGRGMMTGISCP"
+     CDS             1625..2026
+                     /gene_functions="biosynthetic (rule-based-clusters)
+                     ectoine: ectoine_synt"
+                     /gene_kind="biosynthetic"
+                     /locus_tag="ctg591_3"
+                     /sec_met_domain="ectoine_synt (E-value: 2.3e-52, bitscore:
+                     164.0, seeds: 10, tool: rule-based-clusters)"
+                     /transl_table=11
+                     /translation="MIGRTLAECEKTDRKVHSQTGTWDSTRMLLKDDKVGFSFHITTIY
+                     AGSETHIHYQNHFESVYCISGNGEIETIADGKIYKIEPGTLYVLDKHDEHLLRGGSEDM
+                     KLACVFNPPLNGREVHDESGVYPLEAETV"
+ORIGIN
+        1 ccgcccccct tcgcggccgg acacgctgtt cgtctggcag gtcgccgtcg acagttcgat
+       61 gcgcggtcag gggctggccc tgcgcatgct gctggcactg accgcccggg tcgctcgcga
+      121 gtacggcgtg cgttacatgg aaaccaccat ctcgccggac aacggggcgt cacaggcgct
+      181 gttcaagcgg gccttcgacc gcctcgatgc caactgcacg acgcgcacgc tgttcgcccg
+      241 cgacacgcat ttcgccggtc agcacgagga cgaggtgctc taccgcgccg gcccgttcac
+      301 cgtttcccat ctagaagaag agctcaagga gcacgcatga aaacttttga actgaatgaa
+      361 tccagggttc gcagctactg ccgttccttc cccgtggtct tcaagcaggc ccagggcgcc
+      421 gaactggtca cccaggacgg caagcgctac atcgacttcc tcgctggtgc cggcacgctc
+      481 aactacgggc acaaccaccc ggtgctcaag caggcgctgc tcgagtacat cgagagcgac
+      541 ggcatcaccc acgggctgga catgtacacc gaagccaagg agcgtttcct cgaacccttc
+      601 aaccggctga tcctcgagcc gcgcggcatg ggcgactacc gcctgcagta ctccggcccg
+      661 accggcacca acgcggacga ggcggcgatg aagctggcgc gcaaggtcac cgggcgcaac
+      721 aacatcatca gtttcaccaa cggcttccac ggctgcagca ttggcgcgct ggccgccacc
+      781 ggcaaccagc atcaccgcgg cggctccggc atcggcctct ccgacgtcag ccgcatgccc
+      841 tacgccaact atttcggcga caagaccaac accatcggca tgatggacaa gctcttgtcc
+      901 gacccatcca gcgggatcga caagcccgcc gcggtgatcg tcgaggtggt ccagggcgaa
+      961 ggcggtctga acacagcatc ggccgagtgg atgcgcaagc tcgagaagct ctgccgcaag
+     1021 cacgagatgc tgctgatcgt cgatgacatc caggccggct gcggccgcac cgggactttc
+     1081 ttcagcttcg aagaaatggg catccagccg gatatagtca cgctgtccaa gtcgctgtcc
+     1141 ggctacggcc tgccgttcgc catggtgttg ctgcgccagg agctggacca gtggaagccg
+     1201 ggcgaacaca acggcacttt ccgtggcaac aaccatgcat tcgtcacggc ggccgcggcg
+     1261 gtcgagcact tctggcagaa caacgcgttc gccaacagcg tgaaggccaa gggcaagcgc
+     1321 atcgccgacg gcatgcagcg catcatccgt cgccacggcc cggattcgct gttcctcaag
+     1381 ggccgcggga tgatgaccgg catcagctgc cccgatggcg agattgccgc cgcagtgtgc
+     1441 cgccacgcct tcgaaaacgg cctggtgatc gagaccagcg gcgcccacag cgaagtggtc
+     1501 aagtgcctct gcccgctgat catcagcgat gagcagatcg acaaggcgct ttccatcctc
+     1561 gacaaggcct ttgccgccgt gatgagcgag cagaccgaga accaagcttc ctgaggtatc
+     1621 cgcaatgatc ggcagaaccc tcgccgagtg cgaaaagacc gaccgcaagg tccacagcca
+     1681 gaccggcacc tgggacagca cgcgcatgct gctcaaggac gacaaggtgg gattctcctt
+     1741 ccacatcacc accatctacg ccggtagcga gacgcacatc cactaccaga accacttcga
+     1801 gtcggtgtac tgcatcagcg gcaatggcga gatcgaaacc atcgccgacg gcaagatcta
+     1861 caagatcgag ccgggcacgc tgtacgtgct ggacaagcat gacgagcacc tgctgcgcgg
+     1921 tggcagcgaa gacatgaagc tggcctgcgt cttcaacccg ccgctcaacg ggcgcgaagt
+     1981 gcatgacgaa agcggcgtct atccgctgga ggccgaaacc gtctgatacc ggttcaaccg
+     2041 gggcggccac cgcgccgccc cgccattaca agaaaggagg taagcgtgaa ccctatgcaa
+     2101 gcc
+//

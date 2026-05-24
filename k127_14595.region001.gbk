@@ -1,0 +1,107 @@
+LOCUS       k127_14595              1802 bp    DNA              UNK 01-JAN-1980
+DEFINITION  k127_14595 flag=1 multi=3.0000 len=1802.
+ACCESSION   k127_14595
+VERSION     k127_14595
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  .
+            .
+COMMENT     ##antiSMASH-Data-START##
+            Version     :: 8.0.4
+            Run date    :: 2025-10-16 02:59:10
+            NOTE :: This is a single region extracted from a larger record!
+            Orig. start :: 0
+            Orig. end   :: 1802
+            ##antiSMASH-Data-END##
+FEATURES             Location/Qualifiers
+     region          1..1802
+                     /candidate_cluster_numbers="1"
+                     /contig_edge="True"
+                     /product="terpene-precursor"
+                     /region_number="1"
+                     /rules="(PT_FPPS_like and not PT_HPP)"
+                     /tool="antismash"
+     cand_cluster    1..1802
+                     /candidate_cluster_number="1"
+                     /contig_edge="True"
+                     /detection_rules="(PT_FPPS_like and not PT_HPP)"
+                     /kind="single"
+                     /product="terpene-precursor"
+                     /protoclusters="1"
+                     /tool="antismash"
+     protocluster    1..1802
+                     /aStool="rule-based-clusters"
+                     /category="terpene"
+                     /contig_edge="True"
+                     /core_location="[844:1801](+)"
+                     /cutoff="10000"
+                     /detection_rule="(PT_FPPS_like and not PT_HPP)"
+                     /neighbourhood="10000"
+                     /product="terpene-precursor"
+                     /protocluster_number="1"
+                     /tool="antismash"
+     proto_core      845..1801
+                     /aStool="rule-based-clusters"
+                     /tool="antismash"
+                     /cutoff="10000"
+                     /detection_rule="(PT_FPPS_like and not PT_HPP)"
+                     /neighbourhood="10000"
+                     /product="terpene-precursor"
+                     /protocluster_number="1"
+     CDS             complement(2..121)
+                     /locus_tag="ctg940_1"
+                     /transl_table=11
+                     /translation="MGRAGQSDVEQPDTTGRITGLGDDALGIDDYCTIVLKTLG"
+     CDS             complement(298..627)
+                     /locus_tag="ctg940_2"
+                     /transl_table=11
+                     /translation="MAPDFISVAYGANGSRCDRALRCTQHMVSTGLRTVGHLTCVAQSV
+                     ADVEQMVADYAESRIDHILAIRGDMLGGAGQPWVAHPWGLPNATELVRLVKWVHPEACI
+                     GREGA"
+     CDS             845..1801
+                     /gene_functions="biosynthetic (rule-based-clusters)
+                     terpene-precursor: PT_FPPS_like"
+                     /gene_kind="biosynthetic"
+                     /locus_tag="ctg940_3"
+                     /sec_met_domain="PT_FPPS_like (E-value: 4.5e-47, bitscore:
+                     148.1, seeds: 145, tool: rule-based-clusters)"
+                     /transl_table=11
+                     /translation="MYPFDPSSPVSADFRDSVSARILSFLDDEKRVIDAIGAELSPVLD
+                     AARDYTAGGKRLRPAFCYWGHAAAADQPIEPTGLLQAAASLEFLHVSALVHDDLMDHSD
+                     TRRGLPSVHRRFEAAHGIAHGDGPAEQFGCDIAILLGDLLLMWSSQMFTSAPVKADRLA
+                     AATPLLDAMRTEVTCGQVLDVTSQSGMAGSDSESALDLVGRVVEYKCASYTVVRPCQIG
+                     VALAGGSDRLQQTMADFGSPIGRAFQYRDDLLGVFGDAELTGKPAGDDLREGKRTVLVA
+                     HALDRADSHDAARLKSLLGRPDLDDDDVATARRIIETS"
+ORIGIN
+        1 ggccaagggt cttgagtacg atggtgcagt agtcgtcgat cccgagcgca tcgtctccga
+       61 gaccggtaat cctgccggtg gtgtccggtt gctctacgtc gctttgaccc gccctaccca
+      121 acggttagcg gtagtcgggc tcaggaagca aaaatcgcct catcgttccg aggcgaacca
+      181 gcccgttcga ggcgccgcca cgccagcatg gtccgaagct ctgtggtcgc acgagacctg
+      241 ttgagggtgt agtggtggaa gccgagagcg ccaacattaa agagctcaca gcccatgtca
+      301 cgcaccctct ctaccgatgc atgcctctgg gtgaacccac ttgacgaggc ggacaagctc
+      361 agtagcgtta ggtaaccccc agggatgggc cacccaaggc tgtcccgccc cacccagcat
+      421 gtcaccgcga atagccagga tgtggtcgat cctggactcg gcgtaatcag cgaccatctg
+      481 ctccacatca gctaccgatt gggcgacgca ggtgagatga ccgacggtac gcagaccggt
+      541 cgacaccatg tgctgggtgc accgcaaagc gcggtcacac cgcgacccat tcgctccata
+      601 ggccactgaa atgaagtccg gtgccatccc acgagagcat cagtggcact ccacagccga
+      661 gcgctcgctg tgagggtcat aaacccgaaa gagtgcacag ggcgctcccc caaggccaac
+      721 aggtcagcag cggtcggctt ctgggactac ataggtgtga ggctaggcgg cgctcccacc
+      781 aggtgggcca gacgtccagc gtacggactc gtttccgacc attcgacgcc tctatgctgg
+      841 cgctatgtac ccctttgatc cgtcctctcc agtcagcgct gacttccgcg actccgtgag
+      901 cgcaaggatc ctctccttcc tcgacgacga aaagcgggtc attgacgcga tcggcgccga
+      961 gctgtccccc gttctcgacg ccgctcgtga ttacaccgca ggcggcaaac gattgcgccc
+     1021 ggccttctgc tattggggtc atgcagctgc ggcggaccaa cccattgaac ccactggcct
+     1081 gttacaggca gcggcgagcc tcgagtttct gcacgtgtcc gccttggtcc acgacgacct
+     1141 catggaccac tccgacaccc gacgtggatt gccttcggtg caccgtcgtt tcgaggcggc
+     1201 ccatggcatt gcccacggag acggacccgc tgagcaattc ggatgtgaca tcgcgatctt
+     1261 gctcggcgac ctgctactca tgtggtcgtc acagatgttc acgtccgccc cagtcaaagc
+     1321 tgacaggctg gcagcagcca ccccactgct tgacgccatg cgcaccgagg tcacctgcgg
+     1381 ccaggtcctc gacgtcacct cacagtcggg gatggcgggg tccgactccg aatctgctct
+     1441 cgacctggtt ggccgggttg tggagtacaa gtgcgcctct tacacggtcg ttcgtccatg
+     1501 tcagattggt gtggccttgg ctggaggctc tgaccgtcta caacagacga tggccgactt
+     1561 cggctccccc atcggacggg ccttccagta ccgcgacgat cttcttggcg tcttcggcga
+     1621 cgccgagctg actggcaagc ccgctggcga cgatctgaga gaaggcaagc ggactgtgct
+     1681 cgtcgcccat gcgctcgatc gggccgactc ccacgacgct gctcgcttga agtcgttgct
+     1741 gggtcgcccc gacctcgacg atgacgacgt cgccaccgcc cgtcgtatca tcgagacaag
+     1801 tg
+//

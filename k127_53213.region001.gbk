@@ -1,0 +1,109 @@
+LOCUS       k127_53213              1290 bp    DNA              UNK 01-JAN-1980
+DEFINITION  k127_53213 flag=1 multi=3.0000 len=1290.
+ACCESSION   k127_53213
+VERSION     k127_53213
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  .
+            .
+COMMENT     ##antiSMASH-Data-START##
+            Version     :: 8.0.4
+            Run date    :: 2025-10-16 01:05:46
+            NOTE :: This is a single region extracted from a larger record!
+            Orig. start :: 0
+            Orig. end   :: 1290
+            ##antiSMASH-Data-END##
+FEATURES             Location/Qualifiers
+     region          1..1290
+                     /candidate_cluster_numbers="1"
+                     /contig_edge="True"
+                     /product="terpene"
+                     /region_number="1"
+                     /rules="(PT_phytoene_like or phytoene_synt or Lycopene_cycl
+                     or Lycopene_cycl_fung or T1TS or T1TS_KS or T2TS or TS_UbiA
+                     or TS_Pyr4)"
+                     /tool="antismash"
+     cand_cluster    1..1290
+                     /candidate_cluster_number="1"
+                     /contig_edge="True"
+                     /detection_rules="(PT_phytoene_like or phytoene_synt or
+                     Lycopene_cycl or Lycopene_cycl_fung or T1TS or T1TS_KS or
+                     T2TS or TS_UbiA or TS_Pyr4)"
+                     /kind="single"
+                     /product="terpene"
+                     /protoclusters="1"
+                     /tool="antismash"
+     protocluster    1..1290
+                     /aStool="rule-based-clusters"
+                     /category="terpene"
+                     /contig_edge="True"
+                     /core_location="[105:1044](+)"
+                     /cutoff="20000"
+                     /detection_rule="(PT_phytoene_like or phytoene_synt or
+                     Lycopene_cycl or Lycopene_cycl_fung or T1TS or T1TS_KS or
+                     T2TS or TS_UbiA or TS_Pyr4)"
+                     /neighbourhood="10000"
+                     /product="terpene"
+                     /protocluster_number="1"
+                     /tool="antismash"
+     proto_core      106..1044
+                     /aStool="rule-based-clusters"
+                     /tool="antismash"
+                     /cutoff="20000"
+                     /detection_rule="(PT_phytoene_like or phytoene_synt or
+                     Lycopene_cycl or Lycopene_cycl_fung or T1TS or T1TS_KS or
+                     T2TS or TS_UbiA or TS_Pyr4)"
+                     /neighbourhood="10000"
+                     /product="terpene"
+                     /protocluster_number="1"
+     CDS             2..109
+                     /locus_tag="ctg1847_1"
+                     /transl_table=11
+                     /translation="MYIVGAGTHPGAGIPGVVGSAKATAGLMLEQAEAR"
+     CDS             106..1044
+                     /gene_functions="biosynthetic (rule-based-clusters)
+                     terpene: PT_phytoene_like"
+                     /gene_functions="biosynthetic (rule-based-clusters)
+                     terpene: phytoene_synt"
+                     /gene_kind="biosynthetic"
+                     /locus_tag="ctg1847_2"
+                     /sec_met_domain="PT_phytoene_like (E-value: 6.6e-83,
+                     bitscore: 266.0, seeds: 61, tool: rule-based-clusters)"
+                     /sec_met_domain="phytoene_synt (E-value: 6.9e-53, bitscore:
+                     167.2, seeds: 8, tool: rule-based-clusters)"
+                     /transl_table=11
+                     /translation="MTDAVLAASKASIVKGSKSFRSASRLFDPKVREDAWLLYAWCRAC
+                     DDEIDGQDHGFGHEELSPEEQKRRLERLYDLTRRAMTGEPMSDPVFAAFQRVAIRHRLP
+                     ERWAMDLIDGFAMDVEHRDYRTIDDVLAYCWHVAGVVGVMMARVMGVTDPEVLRRAQDL
+                     GLAFQLTNISRDVIEDAEGGRVYLPADWLMEAGLEPTAEAVADPANRDRVHAVTSRLLA
+                     VAEPYYDSARDGLRGLPFRSAMAIAAARGVYREIGRKVRRRGPGVWRERVSVGRFMKLW
+                     LFGRGALIAVWTQTLDRGKAPPPRAAMWTRV"
+     CDS             complement(1041..1289)
+                     /locus_tag="ctg1847_3"
+                     /transl_table=11
+                     /translation="MWALPAVLSALQLFVFGTWLPHRHTRGDGFAARHNARALPMPWIA
+                     SLLTCFHFGLHHEHHLSPTTPWWRLPETRRLMARRNV"
+ORIGIN
+        1 cctctacatc gtcggcgccg gcacccaccc gggcgcgggc attccgggcg tggtcggttc
+       61 ggccaaggcg acggccggtc tgatgctgga gcaagcggag gcccgatgac cgacgccgtc
+      121 ctcgccgcgt ccaaggcgtc gatcgtcaag gggtccaaga gcttccgctc ggcctcccgg
+      181 ctgttcgacc ccaaggtgcg cgaggacgcc tggctgctct acgcctggtg ccgcgcctgc
+      241 gacgatgaga tcgacggcca ggaccacggc ttcggccacg aggaactgtc gcccgaagag
+      301 cagaagcggc gtctggaacg cctctacgac ctgacgcgcc gcgccatgac cggcgagccc
+      361 atgtccgacc cggtcttcgc cgccttccag cgcgtggcca tccgccatcg cctgcccgag
+      421 cgttgggcca tggacctgat cgacggcttc gcgatggacg tggagcaccg cgactatcgg
+      481 acgatcgacg acgtgctcgc ttactgctgg catgtcgcgg gcgtggtcgg cgtcatgatg
+      541 gcccgcgtca tgggcgtgac cgaccctgag gtcctgcgcc gcgcccagga cctgggcctg
+      601 gccttccagc tgacgaacat ctcgcgggat gtgatcgagg acgccgaggg cggccgcgtc
+      661 tatctgcccg ccgactggct gatggaggcg ggcctggaac cgaccgcaga ggccgtggcc
+      721 gatcccgcca accgtgaccg cgtccacgcc gtcacgagcc gcctgctggc cgtcgccgaa
+      781 ccctactacg acagcgcccg cgacggcctg cgcggcttgc cgttccgctc ggccatggcc
+      841 atcgcggctg cacgcggcgt ctatcgggag atcggccgca aggttcgccg tcgcggcccc
+      901 ggcgtctggc gcgagcgggt gtcggtcggc cgcttcatga agctctggct cttcggccgc
+      961 ggcgccctca tcgccgtctg gacccagacg ctggatcgcg gaaaggcccc gccgccgcgc
+     1021 gcggcgatgt ggacccgggt ctagacgttt cgtctcgcca tcagccgccg ggtttccggc
+     1081 aacctccacc acggcgtcgt cggcgacagg tggtgctcgt ggtgcagccc gaagtggaag
+     1141 caggtcaaca gcgacgcaat ccacggcatc ggcaaggcgc gggcattgtg ccgagcggcg
+     1201 aacccgtcgc ccctcgtgtg ccgatgcggc agccacgtcc cgaacacgaa cagctgtagc
+     1261 gcactgagaa ccgcgggcag ggcccagaac
+//

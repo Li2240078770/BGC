@@ -1,0 +1,84 @@
+LOCUS       k127_12958              1055 bp    DNA              UNK 01-JAN-1980
+DEFINITION  k127_12958 flag=1 multi=4.0000 len=1055.
+ACCESSION   k127_12958
+VERSION     k127_12958
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  .
+            .
+COMMENT     ##antiSMASH-Data-START##
+            Version     :: 8.0.4
+            Run date    :: 2025-10-15 05:47:40
+            NOTE :: This is a single region extracted from a larger record!
+            Orig. start :: 0
+            Orig. end   :: 1055
+            ##antiSMASH-Data-END##
+FEATURES             Location/Qualifiers
+     region          1..1055
+                     /candidate_cluster_numbers="1"
+                     /contig_edge="True"
+                     /product="terpene-precursor"
+                     /region_number="1"
+                     /rules="(PT_FPPS_like and not PT_HPP)"
+                     /tool="antismash"
+     cand_cluster    1..1055
+                     /candidate_cluster_number="1"
+                     /contig_edge="True"
+                     /detection_rules="(PT_FPPS_like and not PT_HPP)"
+                     /kind="single"
+                     /product="terpene-precursor"
+                     /protoclusters="1"
+                     /tool="antismash"
+     protocluster    1..1055
+                     /aStool="rule-based-clusters"
+                     /category="terpene"
+                     /contig_edge="True"
+                     /core_location="[1:847](+)"
+                     /cutoff="10000"
+                     /detection_rule="(PT_FPPS_like and not PT_HPP)"
+                     /neighbourhood="10000"
+                     /product="terpene-precursor"
+                     /protocluster_number="1"
+                     /tool="antismash"
+     proto_core      2..847
+                     /aStool="rule-based-clusters"
+                     /tool="antismash"
+                     /cutoff="10000"
+                     /detection_rule="(PT_FPPS_like and not PT_HPP)"
+                     /neighbourhood="10000"
+                     /product="terpene-precursor"
+                     /protocluster_number="1"
+     CDS             2..847
+                     /gene_functions="biosynthetic (rule-based-clusters)
+                     terpene-precursor: PT_FPPS_like"
+                     /gene_kind="biosynthetic"
+                     /locus_tag="ctg1809_1"
+                     /sec_met_domain="PT_FPPS_like (E-value: 5.6e-59, bitscore:
+                     185.6, seeds: 145, tool: rule-based-clusters)"
+                     /transl_table=11
+                     /translation="MNTSLNKSIQSSPLKTNLEESMKYSLNVGGKRIRPVILLLTLKML
+                     NKDYQQGLNSALALEMIHTYSLIHDDLPAMDNDDYRRGKLTNHKVYGEWKAILAGDALL
+                     TKAFELVSNDTTIEDSVKVSIIKRLSKASGHWGMVGGQALDMESEGKSIRLETLESIHE
+                     TKTGALLNFSVMAAVDIAQVEQNIVKNLDEFSHHLGMMFQIKDDLLDVYGDESKLGKKV
+                     GSDIVNHKSTYVSLLGKDGAEEKLNNHQCLALNCLNQISDQYDTSELSDIVDLFYNRDH
+                     "
+ORIGIN
+        1 aattaataca tcactgaata agtcaataca atcatcacca ttaaaaacta atttagaaga
+       61 aagtatgaaa tattcattaa atgttggtgg taaaagaatc agaccagtca tattattatt
+      121 aacactaaaa atgcttaaca aagattatca acaaggacta aatagtgctt tagcattgga
+      181 aatgattcat acttattctt taattcatga tgatttacca gcaatggata atgacgatta
+      241 ccgtagagga aaattaacaa atcataaagt ttatggtgaa tggaaagcca ttcttgctgg
+      301 tgatgcatta ttaacaaaag cttttgaatt agtttctaat gatactacca ttgaagatag
+      361 tgtgaaagta agtattataa aaagactttc aaaagcaagt ggacattggg gaatggtggg
+      421 tggccaagcg cttgatatgg aaagtgaagg gaagtcaatt cgtttagaaa ctttagaatc
+      481 aattcatgaa actaagacag gcgctttact aaatttttca gttatggctg cggtagacat
+      541 tgctcaagta gaacaaaata ttgttaagaa tttagatgaa tttagtcatc atttaggaat
+      601 gatgtttcaa attaaagatg atttactgga tgtgtatggt gatgaatcaa aacttggcaa
+      661 aaaagtaggc agtgatatag taaatcataa aagtacttat gtttctttac ttggaaaaga
+      721 tggagcagaa gaaaagttaa acaatcatca atgtcttgca ttgaactgct taaatcaaat
+      781 ttctgatcaa tatgatactt ctgaattaag cgatattgta gatttattct ataacagaga
+      841 ccattaattt ataacaaaat tttatactat cgtcagaatg tttactttaa cgttataaca
+      901 catttatatc tgtaggttgt cttcatagct tatctatgag gcaatctttt ttaattcttc
+      961 aatttatata caagaattat tcacattttt atttctaaac acttatttta gtattattaa
+     1021 ttatgaaagt gattttgtaa taaatactga tatag
+//

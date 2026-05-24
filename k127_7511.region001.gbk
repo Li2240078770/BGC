@@ -1,0 +1,160 @@
+LOCUS       k127_7511               2994 bp    DNA              UNK 01-JAN-1980
+DEFINITION  k127_7511 flag=1 multi=5.0000 len=2994.
+ACCESSION   k127_7511
+VERSION     k127_7511
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  .
+            .
+COMMENT     ##antiSMASH-Data-START##
+            Version     :: 8.0.4
+            Run date    :: 2025-10-15 03:13:21
+            NOTE :: This is a single region extracted from a larger record!
+            Orig. start :: 0
+            Orig. end   :: 2994
+            ##antiSMASH-Data-END##
+FEATURES             Location/Qualifiers
+     region          1..2994
+                     /candidate_cluster_numbers="1"
+                     /contig_edge="True"
+                     /product="azole-containing-RiPP"
+                     /region_number="1"
+                     /rules="((YcaO or TIGR03604) and (((thio_amide and (PF06968
+                     or PF04055 or PF07366)) or Lant_dehydr_C or Lant_dehydr_N
+                     or (PF06968 or PF04055 or PF07366)) or (goadsporin_like or
+                     PF00881 or TIGR03605)) or TIGR03882 or TIGR03603 or
+                     thiostrepton or TIGR03602)"
+                     /tool="antismash"
+     cand_cluster    1..2994
+                     /candidate_cluster_number="1"
+                     /contig_edge="True"
+                     /detection_rules="((YcaO or TIGR03604) and (((thio_amide
+                     and (PF06968 or PF04055 or PF07366)) or Lant_dehydr_C or
+                     Lant_dehydr_N or (PF06968 or PF04055 or PF07366)) or
+                     (goadsporin_like or PF00881 or TIGR03605)) or TIGR03882 or
+                     TIGR03603 or thiostrepton or TIGR03602)"
+                     /kind="single"
+                     /product="azole-containing-RiPP"
+                     /protoclusters="1"
+                     /tool="antismash"
+     protocluster    1..2994
+                     /aStool="rule-based-clusters"
+                     /category="RiPP"
+                     /contig_edge="True"
+                     /core_location="[0:2992](-)"
+                     /cutoff="10000"
+                     /detection_rule="((YcaO or TIGR03604) and (((thio_amide and
+                     (PF06968 or PF04055 or PF07366)) or Lant_dehydr_C or
+                     Lant_dehydr_N or (PF06968 or PF04055 or PF07366)) or
+                     (goadsporin_like or PF00881 or TIGR03605)) or TIGR03882 or
+                     TIGR03603 or thiostrepton or TIGR03602)"
+                     /neighbourhood="10000"
+                     /product="azole-containing-RiPP"
+                     /protocluster_number="1"
+                     /tool="antismash"
+     proto_core      complement(1..2992)
+                     /aStool="rule-based-clusters"
+                     /tool="antismash"
+                     /cutoff="10000"
+                     /detection_rule="((YcaO or TIGR03604) and (((thio_amide and
+                     (PF06968 or PF04055 or PF07366)) or Lant_dehydr_C or
+                     Lant_dehydr_N or (PF06968 or PF04055 or PF07366)) or
+                     (goadsporin_like or PF00881 or TIGR03605)) or TIGR03882 or
+                     TIGR03603 or thiostrepton or TIGR03602)"
+                     /neighbourhood="10000"
+                     /product="azole-containing-RiPP"
+                     /protocluster_number="1"
+     CDS             complement(1..966)
+                     /gene_functions="biosynthetic (rule-based-clusters)
+                     azole-containing-RiPP: TIGR03604"
+                     /gene_functions="biosynthetic (rule-based-clusters)
+                     azole-containing-RiPP: YcaO"
+                     /gene_kind="biosynthetic"
+                     /locus_tag="ctg1_1"
+                     /sec_met_domain="YcaO (E-value: 1.6e-66, bitscore: 212.9,
+                     seeds: 127, tool: rule-based-clusters)"
+                     /sec_met_domain="TIGR03604 (E-value: 9e-81, bitscore:
+                     259.2, seeds: 25, tool: rule-based-clusters)"
+                     /transl_table=11
+                     /translation="MTVERQPLRERARSLVSPYGLVSQVHPLHANEADPPFHVHLGRTG
+                     HSIHEGQITFEGDIGNTDGAGSGSDSTTAEFIAVMESLERYSSAMWDARSFLLESENNL
+                     QERLVSPNQFPRCSTAELDSGHVLRRYDAGVPIRWVRGWSLTSGHQVWVPAIAVYLHLP
+                     YLNDSERFIRSVSTGCAVHESMRKAVLNGLLEVVERDAIALTWLHELPLPRIAASEAGE
+                     FPPEALASWKSYRDYGIETHLFDATTDFGIPVIFALQISDQDDDIAQLVGAASALEPAE
+                     ALTKVFREMASIRIALRAFLAQSTSIKIYPDVANVTGGAAL"
+     CDS             complement(966..2048)
+                     /locus_tag="ctg1_2"
+                     /transl_table=11
+                     /translation="MNPKNSKVTELWFPDNSDSPCTLLLDLSRASAVGTEPSPQYYCRT
+                     WDPTTKDPGVRVGILDPNRLTHQTAFLGGSGITHHFLVMEKPPSWPLLWNAGFAGLKLS
+                     TISKQLFTASYPWMVKWALQASAWTDDERLLALTKLLVAHADASLPPVDKTEMLGRLPL
+                     KLSLRLITYRSHYESIRARTIDPKAMDTAVNRAFMKYQDELLRWSQSLTCSSSYREKEW
+                     SSPNLSEWSAIIYCHLPQIRQLLSGGGLTVAGTTREDIEASLGHSIPDTRFHERLDPAM
+                     QYYLNHDQDFTAYRFCTGFLYSNLYSLGIPLRLRYLVCGLAARFNEELSDTTWRDLRDL
+                     FHEAATVAYYTRDTDGSGIR"
+     CDS             complement(2045..2992)
+                     /gene_functions="biosynthetic (rule-based-clusters)
+                     azole-containing-RiPP: Lant_dehydr_C"
+                     /gene_kind="biosynthetic"
+                     /locus_tag="ctg1_3"
+                     /sec_met_domain="Lant_dehydr_C (E-value: 1.9e-70, bitscore:
+                     225.5, seeds: 35, tool: rule-based-clusters)"
+                     /transl_table=11
+                     /translation="MVPSDSASMSDPGGWRALHIHLSPSVQSEYLADVILPSMSALMPE
+                     HDYFFLRYWQGGSHLRLRLRSTPERPLDDEAINEVACHLRSLLPALSDQKRAEYRYSQS
+                     LQDQLAEMERADCLPLEAVGTVVERRYQPEYRKYGGSVGVSIAEDVFCSTSRSVLRILS
+                     ERPTSHRQPLGYACQVFIQMLGCLGLATSQVDQFLTRYAQWWTPYSMAARPEILAARLY
+                     ANLSSVVADLWAASEPNGMFSVPALNAYTQWSLRRSSARNTSVKIDPMFLSCLANYIHT
+                     TNNRLGLPPALESTAAYLVQLGFRSVAVRGEKVR"
+ORIGIN
+        1 gagggcggca ccccctgtca cgttagccac atcggggtaa atcttaatcg atgtggactg
+       61 ggcgagaaag gcgcgtagtg ctattcggat cgatgccatt tccctgaata ctttagtcag
+      121 cgcctcagcg ggttccaaag cggatgcagc gcctacgagc tgagcgatgt cgtcatcctg
+      181 atccgatatc tggagcgcaa agatcaccgg aatcccaaaa tccgtcgttg cgtcaaagag
+      241 atgggtctcg attccgtaat ccctatatga cttccaactg gctagcgctt ccggcgggaa
+      301 ctcaccggcc tcgctagccg cgattctggg caagggcaac tcatgcaacc aagtcaaagc
+      361 aatagcatct cgctcgacga cttctaaaag accgttaaga acagccttcc gcatggattc
+      421 atgaaccgca catccggtcg agactgaacg tatgaatcgt tcagagtcgt ttaagtacgg
+      481 cagatgcaga taaaccgcga tcgccggaac ccacacctga tgacctgaag tcagtgacca
+      541 tcctctgacc catcgtattg ggacgcccgc gtcgtaccgc ctgagtacat gtccagaatc
+      601 tagctcggct gtagaacagc gtgggaattg gttgggagat acaagtcgct cctgcagatt
+      661 attttccgat tccagcaaaa aggaacgagc gtcccacatt gcgctggagt agcgctctaa
+      721 ggactccatt actgcaataa attctgccgt ggtactgtcg gatcccgacc ctgccccgtc
+      781 ggtgtttccg atatctccct caaaagtaat ttgcccctcg tgtattgagt ggcctgttcg
+      841 acccaaatgc acatgaaacg gtggatctgc ttcattggcg tgcagagggt gtacttggga
+      901 aactagtccg tatggtgaaa cgaggctcct tgcacgctcc cgcagaggct gacgctcaac
+      961 tgtcattatc taatcccgct cccgtctgtg tcgcgtgtgt aatatgcaac agtagcagcc
+     1021 tcgtggaaga gatcccgtaa atcgcgccaa gtcgtgtccg acagctcctc gttgaaacgt
+     1081 gctgccaacc cacagacaag gtagcgcagc ctcaacggta ttcctagcga gtacaggttg
+     1141 ctgtacaaaa aacccgtgca gaatctgtat gccgtgaagt cttggtcatg attgagataa
+     1201 tactgcatgg cggggtcaag acgctcgtga aatcgtgtat caggaatact gtgacctaag
+     1261 gaggcttcta tatcctcgcg tgtcgtgccc gcgacagtta atcctccccc gctgaggagt
+     1321 tgcctaattt gtgggagatg gcaataaatg atggcgctcc attctgaaag gttgggacta
+     1381 ctccattctt tctcacgata gctcgacgag catgtcaacg actgggacca tcgcaggagc
+     1441 tcgtcttgat acttcatgaa ggcccgatta accgcagtat ccatcgcttt cgggtcaatc
+     1501 gtgcgagcgc ggatgctttc gtagtgggaa cgatatgtga tcagtcgcaa gctcaacttc
+     1561 aaagggaggc ggccgagcat ttcagtctta tcgaccggtg gaaggcttgc atcagcgtgg
+     1621 gcaactagaa gtttcgtaag agccagaagg cgttcgtcgt ccgtccaagc cgatgcctgt
+     1681 agcgcccact ttaccatcca tggatatgac gcggtgaaca attgtttgct tatcgtggaa
+     1741 agcttcaagc ccgcgaaacc cgcgttccat agaagaggcc agctgggtgg tttttccatt
+     1801 accaagaagt gatgcgtaat accggaaccg ccaaggaaag ccgtttgatg agttaagcgg
+     1861 ttgggatcaa gtatgccaac ccttactccg ggatcttttg ttgttgggtc ccaagttcga
+     1921 cagtagtatt gaggactagg ctcagtgccc acagcggagg cccgagataa gtcgagaaga
+     1981 agagtacatg gcgagtctga attatctgga aaccaaagtt ccgtcacttt ggagtttttt
+     2041 ggattcatcg cactttctcc cccctgacag ccaccgatcg gaatccaagt tggacaagat
+     2101 atgccgctgt cgattctagg gcgggtggga gcccaagtcg gttattggtt gtgtgaatgt
+     2161 agttcgctaa gcaagataga aacattgggt ctatctttac gctggtattt ctcgcggacg
+     2221 accgtcgcag tgaccattgg gtataagcat tgagagccgg aaccgagaac attccgttgg
+     2281 gctcacttgc ggcccatagg tccgccacca cgcttgacaa gttggcgtag agacgcgccg
+     2341 ctaagatctc agggcgagcg gccattgagt aaggggtcca ccactgcgca tatctggtga
+     2401 ggaactggtc aacctgcgaa gttgcgagcc ctaagcagcc cagcatctgg atgaaaactt
+     2461 ggcaagcata ccccaagggc tgtcggtggc tagttggtcg ctcacttaga atgcgaagga
+     2521 cagatcggct agtactacag aaaacatcct ctgcaatgga tactccgacc gatccgccat
+     2581 actttctata ttcaggctgg taccggcgct ctaccacggt cccaaccgcc tctaggggaa
+     2641 ggcaatcagc cctttccatt tcggctaact gatcctgaag cgattgcgaa tagcggtact
+     2701 ccgcgcgctt ttggtctgac aacgccggga gaaggctacg gagatggcat gcaacctcgt
+     2761 tgatagcctc atcatctagg gggcgctcgg gagtgctacg gagccgaagc cggagatgtg
+     2821 atcccccctg ccaatatcgg aggaagaagt agtcatgttc tggcatcaag gctgacatcg
+     2881 agggaagaat cacgtcagct aggtactcgg actgcaccga gggagacaag tgaatatgga
+     2941 gcgcccgcca gccgccagga tcagacatgc ttgcgctgtc actcggcaca cagt
+//

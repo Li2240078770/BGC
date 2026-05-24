@@ -1,0 +1,103 @@
+LOCUS       k127_35818              1153 bp    DNA              UNK 01-JAN-1980
+DEFINITION  k127_35818 flag=1 multi=4.0000 len=1153.
+ACCESSION   k127_35818
+VERSION     k127_35818
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  .
+            .
+COMMENT     ##antiSMASH-Data-START##
+            Version     :: 8.0.4
+            Run date    :: 2025-10-16 02:59:10
+            NOTE :: This is a single region extracted from a larger record!
+            Orig. start :: 0
+            Orig. end   :: 1153
+            ##antiSMASH-Data-END##
+FEATURES             Location/Qualifiers
+     region          1..1153
+                     /candidate_cluster_numbers="1"
+                     /contig_edge="True"
+                     /product="RaS-RiPP"
+                     /region_number="1"
+                     /rules="(PF04055 and TIGR01716)"
+                     /tool="antismash"
+     cand_cluster    1..1153
+                     /candidate_cluster_number="1"
+                     /contig_edge="True"
+                     /detection_rules="(PF04055 and TIGR01716)"
+                     /kind="single"
+                     /product="RaS-RiPP"
+                     /protoclusters="1"
+                     /tool="antismash"
+     protocluster    1..1153
+                     /aStool="rule-based-clusters"
+                     /category="RiPP"
+                     /contig_edge="True"
+                     /core_location="[0:1152](-)"
+                     /cutoff="5000"
+                     /detection_rule="(PF04055 and TIGR01716)"
+                     /neighbourhood="10000"
+                     /product="RaS-RiPP"
+                     /protocluster_number="1"
+                     /tool="antismash"
+     proto_core      complement(1..1152)
+                     /aStool="rule-based-clusters"
+                     /tool="antismash"
+                     /cutoff="5000"
+                     /detection_rule="(PF04055 and TIGR01716)"
+                     /neighbourhood="10000"
+                     /product="RaS-RiPP"
+                     /protocluster_number="1"
+     CDS             complement(1..552)
+                     /gene_functions="biosynthetic (rule-based-clusters)
+                     RaS-RiPP: PF04055"
+                     /gene_functions="biosynthetic-additional
+                     (rule-based-clusters) Fer4_12"
+                     /gene_functions="biosynthetic-additional
+                     (rule-based-clusters) QueE"
+                     /gene_kind="biosynthetic"
+                     /locus_tag="ctg962_1"
+                     /sec_met_domain="PF04055 (E-value: 1.4e-19, bitscore: 58.2,
+                     seeds: 518, tool: rule-based-clusters)"
+                     /sec_met_domain="Fer4_12 (E-value: 9e-10, bitscore: 26.1,
+                     seeds: 84, tool: rule-based-clusters)"
+                     /sec_met_domain="QueE (E-value: 1.7e-09, bitscore: 24.5,
+                     seeds: 32, tool: rule-based-clusters)"
+                     /transl_table=11
+                     /translation="MSVLEFIKPRKDSVYTPLNSIRVKLTDNCNWNCWWCHNEGTGSRE
+                     QRLIKNIDFFNDKFFNDFIDLTDSLNITEVHLTGGEPSLHPDIDLIIKKLKEYNFVVKM
+                     TSIGGKKEVFDKIISSGIDGINFSLHAVDTVEMYNTQVNRSNRWVEQNHRKLKELIEYV
+                     SRKGVPVKINTVVASSEDFGR"
+     CDS             complement(835..1152)
+                     /gene_functions="biosynthetic (rule-based-clusters)
+                     RaS-RiPP: TIGR01716"
+                     /gene_kind="biosynthetic"
+                     /locus_tag="ctg962_2"
+                     /sec_met_domain="TIGR01716 (E-value: 2e-16, bitscore: 47.3,
+                     seeds: 14, tool: rule-based-clusters)"
+                     /transl_table=11
+                     /translation="MKHLPTHRRLITSMLFNAFSLSVERNNIVDASYYREQLVQLFFDE
+                     TELYERLVFHLIDSCYNFKMTNELSNILEMRKCIGFLKTLESMSLVDRWEKYIERVLNS
+                     N"
+ORIGIN
+        1 tctaccgaaa tcttcagagc tggctacaac agtatttatc tttacaggaa ctccttttct
+       61 acttacatat tctattagtt cttttaactt ccgatgattt tgctctaccc atctattaga
+      121 acgattaact tgagtgttgt acatttcaac cgtatctacc gcatgtaaac taaaattaat
+      181 tccatctatt cccgaagata ttatcttatc aaaaacctcc tttttacctc caattgaggt
+      241 catcttaaca acaaaattat attctttcaa ttttttaata attaagtcaa tatctggatg
+      301 taaactaggc tcaccacctg tcaaatgtac ctcagtaata tttaaggaat ctgttagatc
+      361 aataaaatca ttaaaaaatt tatcattgaa aaaatcaata ttttttatta atctttgttc
+      421 cctactacct gttccttcat tatgacacca ccagcagttc caattacagt tatctgtcag
+      481 ctttacccta atactattca atggagtata tacggaatct tttctaggtt ttataaactc
+      541 taatacactc attacaacca ccccagttct agtgaatatc tttttcgata ttcaaacttg
+      601 taactctaaa tactataatt ccttaacaga accctaacta aaaattgttt aatcaaaata
+      661 attcttcaag tccagttttt caagacttat ttctatacta aaacaacatc ttcccagaac
+      721 ttcaataatt tcttcatgat taatcctcct tgattataaa aactattaga cctactgcct
+      781 aatgttatta tatcactagc agttggtcta atagttttta tccctaattt gcaattagtt
+      841 actattaagt actctctcaa tatatttttc ccatctatct actaaactca tgctttccaa
+      901 ggttttcaga aagccaatac actttctcat ctctaaaata ttactcaatt catttgtcat
+      961 cttaaaattg taacaactat ctatgaggtg aaaaactaat ctttcatata attctgtttc
+     1021 atcaaaaaat aactggacta attgttctct ataataagat gcatcaacta tattatttct
+     1081 ttctacgctg aggctaaaag cattaaataa catgctggta attaatcttc tatgggtcgg
+     1141 taaatgttta taa
+//

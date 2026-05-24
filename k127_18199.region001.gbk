@@ -1,0 +1,116 @@
+LOCUS       k127_18199              2335 bp    DNA              UNK 01-JAN-1980
+DEFINITION  k127_18199 flag=1 multi=4.0000 len=2335.
+ACCESSION   k127_18199
+VERSION     k127_18199
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  .
+            .
+COMMENT     ##antiSMASH-Data-START##
+            Version     :: 8.0.4
+            Run date    :: 2025-10-15 05:47:40
+            NOTE :: This is a single region extracted from a larger record!
+            Orig. start :: 0
+            Orig. end   :: 2335
+            ##antiSMASH-Data-END##
+FEATURES             Location/Qualifiers
+     region          1..2335
+                     /candidate_cluster_numbers="1"
+                     /contig_edge="True"
+                     /product="NI-siderophore"
+                     /region_number="1"
+                     /rules="IucA_IucC"
+                     /tool="antismash"
+     cand_cluster    1..2335
+                     /candidate_cluster_number="1"
+                     /contig_edge="True"
+                     /detection_rules="IucA_IucC"
+                     /kind="single"
+                     /product="NI-siderophore"
+                     /protoclusters="1"
+                     /tool="antismash"
+     protocluster    1..2335
+                     /aStool="rule-based-clusters"
+                     /category="other"
+                     /contig_edge="True"
+                     /core_location="[0:1083](-)"
+                     /cutoff="20000"
+                     /detection_rule="IucA_IucC"
+                     /neighbourhood="14000"
+                     /product="NI-siderophore"
+                     /protocluster_number="1"
+                     /tool="antismash"
+     proto_core      complement(1..1083)
+                     /aStool="rule-based-clusters"
+                     /tool="antismash"
+                     /cutoff="20000"
+                     /detection_rule="IucA_IucC"
+                     /neighbourhood="14000"
+                     /product="NI-siderophore"
+                     /protocluster_number="1"
+     CDS             complement(1..1083)
+                     /gene_functions="biosynthetic (rule-based-clusters)
+                     NI-siderophore: IucA_IucC"
+                     /gene_kind="biosynthetic"
+                     /locus_tag="ctg1680_1"
+                     /sec_met_domain="IucA_IucC (E-value: 5.4e-50, bitscore:
+                     157.3, seeds: 168, tool: rule-based-clusters)"
+                     /transl_table=11
+                     /translation="MNFNQFINKQNIIMTEDEHNVYDFLKHHDPNWSSNYIDHLLDGRD
+                     KVSQRLITSLHRENLVKSRDHSRILNRHQFAGYGVNVIAILEIYFPTSNIYLYAPITGM
+                     HAFDRLDVEGPFYFKNLSKEDDFERVLHPNQILDWILIEDENLNNEASVQFRNDLNNSA
+                     ANMTFALSFQHYTMRNERAPLYNLIKNANDSYLRSEQSVIEGHPLHPGAKLRKGMNAEE
+                     NFMYSSEFGNVIHLRAVFIHKSISRIQSLNVDYNDAVKQMFPDLIKTLEKEFGEDFNLQ
+                     NYHLMMVHPWQIKHILQSDYQDELNEKLILISNHSVPYYAGLSFRTLVPKQPDLSPHIK
+                     LSTNVHITGEIRTLSEQTTYN"
+     CDS             1141..2334
+                     /locus_tag="ctg1680_2"
+                     /transl_table=11
+                     /translation="MIMIIIINEKDRWNLMAKYFFSSSFLLFLGNWIGQVGLNWFVLTT
+                     YHNAVYLGLVNFCRLIPILLLSVWAGSIADKYDKGLLLRITITSSFIITALLCLLTYSL
+                     NSIPIFIILLYATFRGILSAVETPVRQAVLPDLSSKISTTQAVSFHSFIINICRSIGPA
+                     IAGGLIAVYHTPTTFLAQAVCYFIAAVLCIPIHFEVILSQKEGKPRTLKIELNYFKSNL
+                     EGSQIFITSIIIMATGFSYTTVLPVLTNHIFPGQSQVFGIAMTFCAIGGIVATIVLPSI
+                     LKHLSTVKMYYLSSILFGIALLGIIIHHLVVMFICITLIGLFSQWARTTNRVYFQHSVK
+                     DCDRGKVLSIIMMDRGMIPLGSLIMSFFADMFGILTTFTIMGISTISISLIFYIIQRI"
+ORIGIN
+        1 attatacgtc gtttgttcag acaatgttcg aatctctcca gttatatgca cattcgttga
+       61 taatttgata tgcggggata aatcaggttg tttaggtact aacgttctaa atgatagacc
+      121 agcatagtat ggtactgaat gattacttat caatattaac ttttcgttta gttcatcctg
+      181 gtaatcactt tgtaaaatat gttttatttg ccaagggtga accatcatta aatgataatt
+      241 ttgtaaatta aaatcttcgc caaattcttt ttctaaggtt ttaattaagt caggaaacat
+      301 ttgctttacg gcatcattgt aatctacatt caatgattga atacgactta tacttttatg
+      361 aataaaaacg gctcttagat gaataacatt accaaattct gatgaataca taaagttttc
+      421 ctcagcattc attccttttc ttaacttagc accaggatga aggggatgac cttcgatgac
+      481 agattgttcg gaacgcaagt aactatcatt tgcattttta ataaggttat ataatggcgc
+      541 tctttcatta cgcatcgtat agtgctggaa acttaaagca aaagtcatat tagctgcact
+      601 attatttaaa tcatttctaa attgtacgct agcctcatta tttaagtttt catcttcaat
+      661 taatatccaa tctaatattt gattaggatg tagtacacgt tcaaaatcat cttctttact
+      721 tagattctta aaataaaaag gtccttcgac atcaaggcga tcgaatgcat gcattccagt
+      781 tattggtgca tacaaataaa tatttgatgt tggaaaatag atttctaaaa tggcaatcac
+      841 attaactccg taaccagcaa actgatgtcg attaagtata cgactatgat cgcgactttt
+      901 tactaaattc tccctatgta aagatgtaat taaacgttga cttactttat cacgtccatc
+      961 taataaatga tcaatataat tagaagacca attaggatca tgatgtttaa gaaagtcata
+     1021 tacattatgt tcatcttcag tcattattat attttgttta tttataaatt gattgaaatt
+     1081 cataattcac ctctaaaaaa tattttacaa aaataaataa catttgtata atccatatta
+     1141 atgataatga taattattat caacgaaaaa gacaggtgga atttgatggc aaaatatttc
+     1201 ttttccagtt cttttctgtt atttttagga aattggattg gtcaagtggg tttaaattgg
+     1261 ttcgtactca caacatatca taatgctgta tatttgggtt tagttaattt ctgtcgtctt
+     1321 atacctattt tactattaag tgtttgggca ggatccatag ctgataaata tgacaaaggg
+     1381 cttctgttac ggatcactat tacttcatca ttcataatta cagcattatt gtgtttactt
+     1441 acttatagtc ttaacagtat accgattttc atcattcttt tatatgcaac atttaggggc
+     1501 atactaagtg ctgtagaaac tccagtgaga caagcagttt tacctgattt atctagtaaa
+     1561 atttctacaa ctcaagcagt ttcttttcat tcgttcatta ttaatatatg tcgatcaata
+     1621 ggaccagcaa tagcaggtgg attaatagct gtataccata cacctactac atttttagct
+     1681 caagcagtgt gctattttat cgcagcagtt ttatgtatac ctattcattt tgaagtcata
+     1741 ttaagtcaaa aagaaggaaa accacgaaca ctgaaaatcg aactaaatta ttttaaaagt
+     1801 aatttagaag gtagtcagat attcattacg tctataatta ttatggcaac aggcttttct
+     1861 tacactacag ttttaccagt attaacaaac catatttttc ctggtcaatc gcaagtgttt
+     1921 ggtatagcta tgactttttg tgcgattgga ggaatagttg caacaatagt cttaccatca
+     1981 attttaaaac acttgagtac agtaaaaatg tattatctca gttcaatatt atttggtata
+     2041 gctttactag gtattatcat acatcattta gtagttatgt ttatctgtat tacgttaata
+     2101 ggcttgttta gtcaatgggc tagaacaact aatagagttt attttcaaca tagtgtaaag
+     2161 gactgtgata gagggaaagt attaagtatt ataatgatgg atcgaggtat gattccgtta
+     2221 ggtagtttaa taatgagctt tttcgcggat atgttcggta ttttaactac atttactatt
+     2281 atgggaatta gcactatcag tatttcactc attttttata tcatacaacg tattt
+//

@@ -1,0 +1,122 @@
+LOCUS       k127_4361               1802 bp    DNA              UNK 01-JAN-1980
+DEFINITION  k127_4361 flag=1 multi=2.0000 len=1802.
+ACCESSION   k127_4361
+VERSION     k127_4361
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  .
+            .
+COMMENT     ##antiSMASH-Data-START##
+            Version     :: 8.0.4
+            Run date    :: 2025-10-15 05:47:40
+            NOTE :: This is a single region extracted from a larger record!
+            Orig. start :: 0
+            Orig. end   :: 1802
+            ##antiSMASH-Data-END##
+FEATURES             Location/Qualifiers
+     region          1..1802
+                     /candidate_cluster_numbers="1"
+                     /contig_edge="True"
+                     /product="terpene"
+                     /region_number="1"
+                     /rules="(PT_phytoene_like or phytoene_synt or Lycopene_cycl
+                     or Lycopene_cycl_fung or T1TS or T1TS_KS or T2TS or TS_UbiA
+                     or TS_Pyr4)"
+                     /tool="antismash"
+     cand_cluster    1..1802
+                     /candidate_cluster_number="1"
+                     /contig_edge="True"
+                     /detection_rules="(PT_phytoene_like or phytoene_synt or
+                     Lycopene_cycl or Lycopene_cycl_fung or T1TS or T1TS_KS or
+                     T2TS or TS_UbiA or TS_Pyr4)"
+                     /kind="single"
+                     /product="terpene"
+                     /protoclusters="1"
+                     /tool="antismash"
+     protocluster    1..1802
+                     /aStool="rule-based-clusters"
+                     /category="terpene"
+                     /contig_edge="True"
+                     /core_location="[1201:1801](-)"
+                     /cutoff="20000"
+                     /detection_rule="(PT_phytoene_like or phytoene_synt or
+                     Lycopene_cycl or Lycopene_cycl_fung or T1TS or T1TS_KS or
+                     T2TS or TS_UbiA or TS_Pyr4)"
+                     /neighbourhood="10000"
+                     /product="terpene"
+                     /protocluster_number="1"
+                     /tool="antismash"
+     proto_core      complement(1202..1801)
+                     /aStool="rule-based-clusters"
+                     /tool="antismash"
+                     /cutoff="20000"
+                     /detection_rule="(PT_phytoene_like or phytoene_synt or
+                     Lycopene_cycl or Lycopene_cycl_fung or T1TS or T1TS_KS or
+                     T2TS or TS_UbiA or TS_Pyr4)"
+                     /neighbourhood="10000"
+                     /product="terpene"
+                     /protocluster_number="1"
+     CDS             complement(1..1191)
+                     /gene_functions="biosynthetic-additional
+                     (rule-based-clusters) DAO"
+                     /gene_kind="biosynthetic-additional"
+                     /locus_tag="ctg645_1"
+                     /sec_met_domain="DAO (E-value: 2.7e-23, bitscore: 70.2,
+                     seeds: 521, tool: rule-based-clusters)"
+                     /transl_table=11
+                     /translation="MHAVVIGAGIAGLATAALLGREGYEVTVVDSLDEVGGRAGSFAED
+                     GFRWDTSPSWYLMPEAFDHFFALCGTSTEAELDLVDLSPAYRVFHGDAPVDVHSGIEEV
+                     TALFESVEPGAGNKVKNYLAQASDTYDMALEHFLYTTFSAPLNLVHRDIRTRLSRLVAL
+                     LAANLQQHVGRNFADARLRQILSYPAVFLSSEPAAAPALYSLMSHTDLVEGVRYPQGGF
+                     AAVVQAAYRQAKKFGATFRLGEEVTSIKVSNRQVTGVRTNKGAIHADIVVSAADLHHTE
+                     TQLLPPQLRTYPERYWGRRNPGLGTVLILAGVKGKLPELAHHTLLFSKDWDPDFRAVYS
+                     GPEPSRPLGASESIYVSKTSATDPSVAPEGHENLFILVPVPAAEAPGFGNAYHAEES"
+     CDS             complement(1202..1801)
+                     /gene_functions="biosynthetic (rule-based-clusters)
+                     terpene: phytoene_synt"
+                     /gene_functions="biosynthetic (rule-based-clusters)
+                     terpene: PT_phytoene_like"
+                     /gene_kind="biosynthetic"
+                     /locus_tag="ctg645_2"
+                     /sec_met_domain="phytoene_synt (E-value: 1.3e-23, bitscore:
+                     70.7, seeds: 8, tool: rule-based-clusters)"
+                     /sec_met_domain="PT_phytoene_like (E-value: 3.9e-25,
+                     bitscore: 75.7, seeds: 61, tool: rule-based-clusters)"
+                     /transl_table=11
+                     /translation="MLTARRCGFPREYLAAFFHSMRADLKQREYSSAELQDYIYGSAEV
+                     IGLLCLQIFLAEESVSPADRTAMERGARALGSAFQKINFLRDLGEDSSTLGRTYFQQAP
+                     SGRIDEATKSALIAEIRQELATAALTIDLLPASARVGVSAAADIFAELTNRLAATPATD
+                     LATTRVSVPNHTKAWLAARAVRRRGHSKHVPHPAED"
+ORIGIN
+        1 ggactcctca gcgtgatagg cattgccaaa cccgggcgcc tccgcggccg gcaccggcac
+       61 cagaatgaag agattttcgt ggccctcggg ggcgacactt gggtcggtgg cggaggtctt
+      121 ggacacgtag atggactcgg aggcccccaa cggccgggag ggctctgggc cggaatagac
+      181 ggcgcggaaa tccggatccc agtccttgct aaagagcaac gtatggtgtg ccagctcggg
+      241 cagcttgccc ttcaccccgg ccaagatgag cacggtaccc aggcccggat tgcgccggcc
+      301 ccagtaacgc tccgggtagg tgcgcagctg cggcggcaaa agctgggtct cggtgtggtg
+      361 caagtccgct gcggagacca cgatatcggc gtggatggcg cccttgttcg tgcgcacgcc
+      421 cgttacctgc cgattagata ccttgatgga ggtaacctcc tcgcccaaac ggaaggttgc
+      481 gccaaacttc ttcgcttgtc ggtaggcggc ctggaccacg gcggcgaaac caccttgtgg
+      541 gtagcgcacc ccctccacca ggtcggtgtg gctcatcagg gaatataggg ctggggcggc
+      601 ggccggctcg gaggataaaa agaccgccgg ataactcaga atctggcgca ggcgggcatc
+      661 agcgaagtta cggcccacgt gctgttgcag gtttgccgca agcagcgcca cgaggcgaga
+      721 aagccgggtg cgaatatcgc ggtgcaccaa attgagcggc gcggagaagg tggtgtagag
+      781 gaagtgctcg agcgccatgt cataggtatc gctggcctgc gccaagtagt ttttaacctt
+      841 attacccgcg ccgggttcca cggactcgaa aagcgcggtg acttcttcga tgcccgagtg
+      901 cacgtctacg ggcgcatccc catgaaaaac acggtaggcg ggggagaggt ccaccagatc
+      961 tagctccgcc tcggtagagg tgccgcagag cgcaaagaaa tgatcgaaag cctcgggcat
+     1021 gagataccag gacgggctcg tatcccagcg aaagccgtct tctgcaaagc tgccggcgcg
+     1081 gcctcccacc tcatccagcg agtccaccac ggtgacctcg tatccttcgc ggccgagcaa
+     1141 ggcggcggtg gcgagtccag cgatgccggc tccgatgacg acggcgtgca tgacgttctc
+     1201 cttaatcttc ggctgggtgt gggacgtgct tgctgtggcc gcggcggcgc actgcgcggg
+     1261 ccgctaacca agccttggtg tggttgggca cggatacgcg cgtggtggcg aggtccgtag
+     1321 caggggttgc ggcgaggcga ttggtcagct cggcaaagat atccgccgcc gcgctcacac
+     1381 caacccgtgc ggaggcaggt agcaagtcga tggtgagcgc ggcggtagca agctcctggc
+     1441 ggatctctgc gatgagcgcg gacttggtgg cctcatcaat ccggccggat ggggcctgct
+     1501 gaaaataggt gcgccccaaa gtagagctat cctcgcccaa atcacgcagg aagtttatct
+     1561 tctggaatgc cgaacctagc gcgcgggcgc cgcgttccat ggcagtgcgg tcggcgggtg
+     1621 aaacgctttc ctcggctagg aaaatctgta ggcacaaaag cccaatgact tccgccgagc
+     1681 cgtagatata gtcttgcagc tcggccgaag aatactcgcg ttgtttaaga tccgcgcgca
+     1741 tggagtgaaa gaaggcagca aggtactcgc gggggaagcc acagcgacgc gcggttaagg
+     1801 ca
+//

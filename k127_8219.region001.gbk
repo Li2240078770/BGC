@@ -1,0 +1,237 @@
+LOCUS       k127_8219               4522 bp    DNA              UNK 01-JAN-1980
+DEFINITION  k127_8219 flag=0 multi=127.7110 len=4522.
+ACCESSION   k127_8219
+VERSION     k127_8219
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  .
+            .
+COMMENT     ##antiSMASH-Data-START##
+            Version     :: 8.0.4
+            Run date    :: 2025-10-15 11:38:06
+            NOTE :: This is a single region extracted from a larger record!
+            Orig. start :: 0
+            Orig. end   :: 4522
+            ##antiSMASH-Data-END##
+FEATURES             Location/Qualifiers
+     region          1..4522
+                     /candidate_cluster_numbers="1"
+                     /contig_edge="True"
+                     /product="RiPP-like"
+                     /region_number="1"
+                     /rules="(strepbact or Antimicrobial14 or Bacteriocin_IId or
+                     BacteriocIIc_cy or Bacteriocin_II or Bacteriocin_IIi or
+                     Lactococcin or Antimicrobial17 or Lactococcin_972 or
+                     Bacteriocin_IIc or LcnG-beta or Cloacin or Linocin_M18 or
+                     TIGR03651 or TIGR03693 or TIGR03601 or TIGR03795 or
+                     TIGR03975 or DUF692 or TIGR01193 or (YcaO or TIGR03604))"
+                     /tool="antismash"
+     cand_cluster    1..4522
+                     /candidate_cluster_number="1"
+                     /contig_edge="True"
+                     /detection_rules="(strepbact or Antimicrobial14 or
+                     Bacteriocin_IId or BacteriocIIc_cy or Bacteriocin_II or
+                     Bacteriocin_IIi or Lactococcin or Antimicrobial17 or
+                     Lactococcin_972 or Bacteriocin_IIc or LcnG-beta or Cloacin
+                     or Linocin_M18 or TIGR03651 or TIGR03693 or TIGR03601 or
+                     TIGR03795 or TIGR03975 or DUF692 or TIGR01193 or (YcaO or
+                     TIGR03604))"
+                     /kind="single"
+                     /product="RiPP-like"
+                     /protoclusters="1"
+                     /tool="antismash"
+     protocluster    1..4522
+                     /aStool="rule-based-clusters"
+                     /category="RiPP"
+                     /contig_edge="True"
+                     /core_location="[877:1222](+)"
+                     /cutoff="20000"
+                     /detection_rule="(strepbact or Antimicrobial14 or
+                     Bacteriocin_IId or BacteriocIIc_cy or Bacteriocin_II or
+                     Bacteriocin_IIi or Lactococcin or Antimicrobial17 or
+                     Lactococcin_972 or Bacteriocin_IIc or LcnG-beta or Cloacin
+                     or Linocin_M18 or TIGR03651 or TIGR03693 or TIGR03601 or
+                     TIGR03795 or TIGR03975 or DUF692 or TIGR01193 or (YcaO or
+                     TIGR03604))"
+                     /neighbourhood="5000"
+                     /product="RiPP-like"
+                     /protocluster_number="1"
+                     /tool="antismash"
+     proto_core      878..1222
+                     /aStool="rule-based-clusters"
+                     /tool="antismash"
+                     /cutoff="20000"
+                     /detection_rule="(strepbact or Antimicrobial14 or
+                     Bacteriocin_IId or BacteriocIIc_cy or Bacteriocin_II or
+                     Bacteriocin_IIi or Lactococcin or Antimicrobial17 or
+                     Lactococcin_972 or Bacteriocin_IIc or LcnG-beta or Cloacin
+                     or Linocin_M18 or TIGR03651 or TIGR03693 or TIGR03601 or
+                     TIGR03795 or TIGR03975 or DUF692 or TIGR01193 or (YcaO or
+                     TIGR03604))"
+                     /neighbourhood="5000"
+                     /product="RiPP-like"
+                     /protocluster_number="1"
+     CDS             complement(1..663)
+                     /NRPS_PKS="Domain: PKS_KR (14-174). E-value: 8.5e-13.
+                     Score: 40.5. Matches aSDomain:
+                     nrpspksdomains_ctg738_1_PKS_KR.1"
+                     /gene_functions="biosynthetic-additional
+                     (rule-based-clusters) adh_short"
+                     /gene_kind="biosynthetic-additional"
+                     /locus_tag="ctg738_1"
+                     /sec_met_domain="adh_short (E-value: 2.8e-34, bitscore:
+                     107.4, seeds: 230, tool: rule-based-clusters)"
+                     /transl_table=11
+                     /translation="MNDMEATRDERPWALVSGASGGLGQAFSRHLASCGVNLVLTGRRQ
+                     DVLDDLANQLTTRYGIQTIVHPCDISSASERLALVNEIAGRGIIINTLINNAGFGAAGR
+                     IAQTDPMRQASQVEVNCEAIVHLCGLLLPGMIAAKHGSIINVASTAAFQPIPQFATYAA
+                     SKSFVLSFTRALWAETNGTGVRATAICPGPTETGFFDAAGVPRMGAGARRIPDDVVHT"
+     aSDomain        complement(142..621)
+                     /aSDomain="PKS_KR"
+                     /aSTool="nrps_pks_domains"
+                     /database="nrpspksdomains.hmm"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksdomains_ctg738_1_PKS_KR.1"
+                     /evalue="8.50E-13"
+                     /label="ctg738_1_PKS_KR.1"
+                     /locus_tag="ctg738_1"
+                     /protein_end="174"
+                     /protein_start="14"
+                     /score="40.5"
+                     /tool="antismash"
+                     /translation="LVSGASGGLGQAFSRHLASCGVNLVLTGRRQDVLDDLANQLTTRY
+                     GIQTIVHPCDISSASERLALVNEIAGRGIIINTLINNAGFGAAGRIAQTDPMRQASQVE
+                     VNCEAIVHLCGLLLPGMIAAKHGSIINVASTAAFQPIPQFATYAASKSFVLSFTRA"
+     CDS_motif       complement(532..621)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg738_1_0001"
+                     /evalue="1.00E-07"
+                     /label="PKSI-KR_m1"
+                     /locus_tag="ctg738_1"
+                     /protein_end="44"
+                     /protein_start="14"
+                     /score="24.6"
+                     /tool="antismash"
+                     /translation="LVSGASGGLGQAFSRHLASCGVNLVLTGRR"
+     CDS             878..1222
+                     /gene_functions="biosynthetic (rule-based-clusters)
+                     RiPP-like: Lactococcin_972"
+                     /gene_kind="biosynthetic"
+                     /locus_tag="ctg738_2"
+                     /sec_met_domain="Lactococcin_972 (E-value: 7.2e-10,
+                     bitscore: 28.2, seeds: 6, tool: rule-based-clusters)"
+                     /transl_table=11
+                     /translation="MLRGNKWRVHGVVLTAALAIGSGVAAAAPAFATDNMDCNWLGFNC
+                     RAFWDHGYGSSNVWSNYKHLDNKHAASSFGNTPEGVRRKSDSGCKPASSWANSKLEGVT
+                     SKREVYYRSC"
+     CDS             1290..3341
+                     /locus_tag="ctg738_3"
+                     /transl_table=11
+                     /translation="MLKAGRVVAVLMSLYMAFGLIWTGARDPYMGVDVELYGVGARPST
+                     MVGKAWPASKMEEWSREFDVDVLVAGTPKRAGVIAGYPASQNSEFATWLKNGYPCLNSC
+                     VAKPLNLKDHPGDIRDFETEVAGLYFMGGRSKEAAATASAYFKSRGWSTGFEELDSRQN
+                     WITDFQDLFGRLMLVSSAIVLLLVGGCVLTRSHSVGVLLLQGSSRLGLVLVDLLTWVKL
+                     MLSGAVFGLVGMFLLFRVAFGGHQFGRVVLAFTPIWAALTIVGALGIFFAHGILSRSSI
+                     LGMVKGETRFGATFPIVYLLRTFLILAMVSLLMALMSSVSDYQEQRQVEAHLGAMKTLS
+                     LLQFNAGVGDDVEHQGSAVPEFTRLLSSGEFIVNQATPAYYLDTSDSITDQLGNGQESL
+                     VIEASSGFFKMNSFTMLNGRPVDFSRDIVRDNMTLLVPAGTNPKSFDIVSGYVKNVVHS
+                     NGAIPGMKPGVAPHVVLVKRSDRYYNTYGRGISRVKNPIIIVYPNTFRPSQDYVTSLQG
+                     LFVESRRQAEVLASAPNFASLISDSRPAAKVVSESVASKQGKMDQGLIELLGLLLVLPL
+                     CTLAAVFLYVRQNSKRVFIQTTSGHRLVDIAPMLIVVDVITAAALCWYSWPKGAVLDDL
+                     HKYGELALMAPKVQFAFVIMVFLLVVLLQYGLLDRLRWGIVRHHAAEE"
+     CDS             3380..4003
+                     /locus_tag="ctg738_4"
+                     /transl_table=11
+                     /translation="MLEISELAKSFGSRALWEGLNWTFMREGMTAVVGSSGSGKSTLLN
+                     CLGTLDRPTGGRILWNGKDVAAASGRQRRRMRKSDLGYLFQNYALVEHATVRQNLNYAI
+                     HGAWPWKRDDFNEELRQVGLEGRGNDPIHRLSGGEQQRVALARLLAKKPPLILADEPTG
+                     ALDSENAQMVIDSLREMAQQGATVVVATHSDMVRDACDECLCLD"
+     CDS             4040..4336
+                     /locus_tag="ctg738_5"
+                     /transl_table=11
+                     /translation="MPTKTIVDLAVELLVFLGISALVSIVVAMPFPKVRVSRSRVCRVI
+                     VGGTAAGVVAAEIWAQFYHHERLGRAAITICIVVSLIWAVVSAVVSSRSDSSA"
+     CDS             complement(4386..4520)
+                     /locus_tag="ctg738_6"
+                     /transl_table=11
+                     /translation="MVVATEPLAIRLSGLADFAMAFGMAWMSTGLLSPVIPFTAHLHP"
+ORIGIN
+        1 ggtatggacc acgtcgtctg ggatgcgtcg agcgccggcc cccatacgag gtactcccgc
+       61 ggcgtcgaag aatccggttt cggtggggcc agggcagatc gcggtggcgc gcacacctgt
+      121 gccattggtc tcagcccata gggcgcgggt gaaggacagc acgaaggatt tcgatgccgc
+      181 gtaggtggcg aattgcggaa tgggctggaa agccgcagtg gaagcgacat taataatcga
+      241 tccgtgcttg gctgcgatca tgccaggtag cagtaacccg cacaggtgga cgatagcttc
+      301 gcagttgacc tctacctggg aagcctgacg catcggatcg gtctgggcaa tccggccagc
+      361 agcaccgaat ccggcattgt tgatgagggt gttgatgatg atccctcgtc cggcgatctc
+      421 gttgacaaga gccagccgct ctgatgccga ggagatgtca cagggatgga cgatggtttg
+      481 gattccgtac ctggtggtga gctggttagc gaggtcgtca agaacgtcct gacgccgtcc
+      541 ggtcaaaacg aggttgacgc cgcagctggc tagatggcgg ctaaatgcct gccccagacc
+      601 accactggcc ccgctcacca gtgcccacgg gcgttcgtcg cgagtcgcct ccatgtcatt
+      661 catgtttcaa gtcttccacg ctcccaccgg agtgtatcct cacgcaggtg agttcgggac
+      721 gcccgatcat ctgtaatgcg tgtgggcctt ggtggcgctg tcgtcgattg tggtttacac
+      781 gacgatgaag gccaggcgcg aggttttgac agcttctgta gatactttat aacatccttt
+      841 cgcggctgac actggttcgg ccgcgaaagg aacaatgatg ttgcgcggga acaagtggcg
+      901 tgtgcacggg gtcgtgctta ctgcggcgct cgcgattggc tctggtgtcg cagcggcggc
+      961 acctgctttt gccacagata acatggactg taactggctt ggtttcaact gccgtgcctt
+     1021 ctgggatcat ggttacggta gttccaatgt gtggagtaac tacaagcacc ttgacaataa
+     1081 gcatgcagct tcgtcattcg ggaacacgcc tgagggtgtc cgtagaaaga gtgactccgg
+     1141 ttgtaagccg gctagttcct gggctaactc taagctggaa ggtgtgacca gcaaacgcga
+     1201 agtgtattac aggtcctgct gaactgtaca tgttgtggcc tggtgctgat tcgggtgcca
+     1261 ggctgcagta agtcgccaag aggggaaaga tgctgaaagc tggcagggtc gtagcagttc
+     1321 tgatgtcttt gtatatggct ttcggtctta tttggactgg cgcccgtgac ccctatatgg
+     1381 gggtcgacgt cgaattgtat ggtgtgggtg cgcgaccatc cacgatggtc ggtaaagcgt
+     1441 ggccagcttc gaaaatggag gagtggtcgc gtgagttcga tgtcgatgtt cttgttgcgg
+     1501 gaaccccgaa gcgcgctggt gttatcgctg gctaccccgc ctcgcagaac tccgaatttg
+     1561 ccacatggtt gaaaaatggc tacccttgcc tgaattcctg tgttgcaaag ccacttaacc
+     1621 tcaaggatca tcctggcgat atacgggatt ttgagacaga agtggctggg ttgtatttca
+     1681 tgggagggcg ttcgaaggag gctgcagcga cggcgagcgc gtacttcaag agtcgcgggt
+     1741 ggagtacagg gtttgaggaa ctggactctc ggcagaactg gatcaccgat ttccaggatt
+     1801 tgttcgggcg cttgatgctg gtttcatcgg cgatcgtcct gttgcttgtt ggcggatgtg
+     1861 ttctgacgcg gagccactcc gtaggtgttt tactcttgca agggtcgtct cgcctagggc
+     1921 tggtgctggt tgatctcctt acgtgggtga agctcatgct atcgggagct gtgttcggtc
+     1981 tcgtggggat gttcctgttg ttcagggtgg cctttggtgg gcaccagttc ggcagagtgg
+     2041 tgctggcttt caccccgatt tgggcagctc tcaccatcgt tggtgcatta ggaatattct
+     2101 tcgctcatgg gatactgagt cgttccagca ttctaggaat ggtcaaggga gagactcggt
+     2161 ttggcgccac tttccccatt gtgtatttgc ttcgaacctt cttgattcta gccatggtct
+     2221 cgctgttgat ggcattgatg agtagcgtca gcgactatca agagcagcgc caggtagaag
+     2281 cccacctggg ggctatgaaa acactttcat tgctgcaatt caacgcgggg gttggcgacg
+     2341 acgttgagca ccaggggtca gctgttcctg aattcactcg actgctttcc agtggagaat
+     2401 tcattgtgaa tcaggcgacg ccagcctact acctggatac ttcggactca atcaccgatc
+     2461 agcttgggaa cggtcaggaa tcactggtga tcgaagcgag ttcagggttc ttcaagatga
+     2521 attctttcac gatgttgaac gggcggccag ttgacttcag tcgcgacatc gttcgggaca
+     2581 acatgactct gctggtgcca gcaggcacta accccaaaag cttcgatatc gtcagtggct
+     2641 atgtgaaaaa tgtagtccat tccaatgggg ccatcccagg aatgaagccg ggggttgctc
+     2701 cgcacgtggt tcttgtcaag cgttcagatc gctactataa tacgtacggg aggggaatct
+     2761 ctcgggtcaa aaatccaatt attatcgtat atcctaacac atttagacct tcgcaggatt
+     2821 atgtcacttc gctgcagggc cttttcgtgg agtcccgcag gcaggcagag gtcctggcat
+     2881 cagcccccaa cttcgcatcc ctgatcagcg attcgcggcc tgccgccaag gtggtcagtg
+     2941 agtccgtggc gagcaaacaa gggaaaatgg atcaaggctt gattgagctg ctgggcctgc
+     3001 ttcttgtcct gccgctctgc acgctcgctg cggtttttct ctatgtccga caaaactcta
+     3061 agagggtctt catccagaca acctctggcc accgcttggt tgatattgca ccgatgctaa
+     3121 ttgtggttga tgtgatcaca gctgctgcat tgtgttggta ttcctggccc aagggcgcag
+     3181 tgcttgacga tctgcacaaa tacggagagc ttgccctgat ggctccgaag gttcaattcg
+     3241 cgttcgtcat catggtgttc ttgttggttg tgctgctcca gtatgggctt ctcgataggc
+     3301 tgcggtgggg tatcgtgcgt catcatgctg cagaggaatg attagaacag tttttgaaac
+     3361 tcgtttcgaa aggtagatga tgctcgaaat ctctgagctg gccaaatcgt ttggctccag
+     3421 agcgttgtgg gaggggctga actggacgtt catgcgcgaa ggcatgacag ccgtggtggg
+     3481 ttcgagtggc tcgggaaaat cgacactgtt gaactgcctt ggaacattgg atcgtccaac
+     3541 gggtgggcgt atcctttgga atggtaaaga tgtcgctgct gcaagcggtc gtcagaggcg
+     3601 acggatgcgg aaatctgacc tcggttattt attccagaac tacgcattgg ttgagcacgc
+     3661 caccgttcgc cagaacttga attacgccat acatggagcg tggccgtgga agcgtgatga
+     3721 ctttaacgag gaactgcgtc aagtgggcct ggaggggcgc ggcaatgatc cgatccatcg
+     3781 actcagtgga ggcgagcagc agcgggtcgc cctggcgagg ctcttggcaa agaagcctcc
+     3841 actcattctc gctgatgaac cgactggtgc ccttgactct gaaaacgccc agatggttat
+     3901 cgatagtctt cgtgagatgg cgcaacaagg tgcaacggta gttgttgcta ctcacagtga
+     3961 catggtgagg gatgcctgtg atgagtgtct ttgcctggac tagtgatcac ccgttatttg
+     4021 acctaacaag gaaaatttga tgcctaccaa aacaattgtt gatcttgcgg tcgagttgtt
+     4081 ggtgttcttg ggaatttccg ctctcgtctc tatcgttgtt gcgatgccgt ttccgaaagt
+     4141 cagggtttcg cgctcgagag tttgtcgcgt tatcgtgggt ggcactgcgg ccggagtcgt
+     4201 ggccgcagaa atatgggctc agttttatca ccatgaacgt ctggggcggg cggcaatcac
+     4261 gatctgcatt gttgtttccc ttatctgggc agttgtgagc gcggtggtct cgtcacgatc
+     4321 tgattcctcg gcgtgatggt ggttccccgg cttcgggttc tcccctgccg gtctcagatc
+     4381 acaggtcagg ggtgcaggtg tgccgtgaaa ggtatgacgg gggacaacag tccggtgctc
+     4441 atccacgcca tgccgaaggc catggcgaag tcagcgagcc cggagagccg gattgcgagg
+     4501 ggctcggtag cgactacgtg gc
+//

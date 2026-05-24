@@ -1,0 +1,100 @@
+LOCUS       k127_165120             1187 bp    DNA              UNK 01-JAN-1980
+DEFINITION  k127_165120 flag=1 multi=3.0000 len=1187.
+ACCESSION   k127_165120
+VERSION     k127_165120
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  .
+            .
+COMMENT     ##antiSMASH-Data-START##
+            Version     :: 8.0.4
+            Run date    :: 2025-10-15 11:38:06
+            NOTE :: This is a single region extracted from a larger record!
+            Orig. start :: 0
+            Orig. end   :: 1187
+            ##antiSMASH-Data-END##
+FEATURES             Location/Qualifiers
+     region          1..1187
+                     /candidate_cluster_numbers="1"
+                     /contig_edge="True"
+                     /product="cyclic-lactone-autoinducer"
+                     /region_number="1"
+                     /rules="(TIGR04223 or AgrB)"
+                     /tool="antismash"
+     cand_cluster    1..1187
+                     /candidate_cluster_number="1"
+                     /contig_edge="True"
+                     /detection_rules="(TIGR04223 or AgrB)"
+                     /kind="single"
+                     /product="cyclic-lactone-autoinducer"
+                     /protoclusters="1"
+                     /tool="antismash"
+     protocluster    1..1187
+                     /aStool="rule-based-clusters"
+                     /category="RiPP"
+                     /contig_edge="True"
+                     /core_location="[877:1018](-)"
+                     /cutoff="20000"
+                     /detection_rule="(TIGR04223 or AgrB)"
+                     /neighbourhood="10000"
+                     /product="cyclic-lactone-autoinducer"
+                     /protocluster_number="1"
+                     /tool="antismash"
+     proto_core      complement(878..1018)
+                     /aStool="rule-based-clusters"
+                     /tool="antismash"
+                     /cutoff="20000"
+                     /detection_rule="(TIGR04223 or AgrB)"
+                     /neighbourhood="10000"
+                     /product="cyclic-lactone-autoinducer"
+                     /protocluster_number="1"
+     CDS             complement(3..851)
+                     /locus_tag="ctg1295_1"
+                     /transl_table=11
+                     /translation="MDDINLFPFAGLQIFLMIWVTKVIINMKFNFRDYIIVFTIVIPSA
+                     IMYYFWQSKALIFLVIIITIFFYTKIKLYSILVVLFTTMILYITNFLTVYIHLTIKDYI
+                     PFKFALQLIHFSFFVIITLIIAYLTQLLFNELKVSYLSLNKRYLFIITIVLFISFILLY
+                     MVSQTDMRGNDTLKLYAILLLGIMVFLSVVILVMSNFTLREMRYKRNVKEIEAYYEYTL
+                     RIESINNEMRKFRHDYVNILTTLSDYIREDDMPGLRKYFDEHIVPMKDKLKTRSIKMNG
+                     IE"
+     CDS             complement(878..1018)
+                     /gene_functions="biosynthetic (rule-based-clusters)
+                     cyclic-lactone-autoinducer: TIGR04223"
+                     /gene_functions="biosynthetic-additional
+                     (rule-based-clusters) triceptide_precursor"
+                     /gene_kind="biosynthetic"
+                     /locus_tag="ctg1295_2"
+                     /sec_met_domain="TIGR04223 (E-value: 2e-15, bitscore: 44.4,
+                     seeds: 127, tool: rule-based-clusters)"
+                     /sec_met_domain="triceptide_precursor (E-value: 1.0,
+                     bitscore: 10.0, seeds: 0, tool: rule-based-clusters)"
+                     /transl_table=11
+                     /translation="MENIFNLFIKIFTTILEFVGTVAGDSVCASYFDEPEVPEELTKLY
+                     E"
+     CDS             complement(1002..1187)
+                     /locus_tag="ctg1295_3"
+                     /transl_table=11
+                     /translation="MKRLVKRKKILSIFLYSIIVVISLVTKEPINKLILFGIILESLTL
+                     LPIFFPKEDINHGKHF"
+ORIGIN
+        1 ttttcaatac cattcatttt aatagagcga gtttttaatt tatctttcat tgggacgata
+       61 tgttcatcaa aatatttgcg taatccaggc atatcatctt ctcttatgta atctgaaaga
+      121 gtggtgagga tattaacata atcatgtcgg aacttacgca tttcattgtt aatgctttct
+      181 atacgtaacg tgtactcata atatgcttcg atttctttta cattacgttt atacctcatt
+      241 tcacggagtg taaaattgga catcactaat ataactacac ttaaaaaaac cataataccc
+      301 aacaataaga tggcatataa tttaagcgta tcatttcctc gcatatcagt ttgtgacacc
+      361 atataaagta aaataaatga tataaaaagg acaattgtta ttatgaataa gtatctttta
+      421 ttgagtgaca agtaggatac ttttaattca ttgaacaata gttgagttaa ataagcaatg
+      481 attagagtta tgattacaaa aaagctaaaa tgtattaact gtaaagcaaa tttaaacgga
+      541 atatagtctt ttatagttaa atgtatgtaa acagttaaga aattagttat atataagatc
+      601 atagtggtga ataatacaac taatattgaa taaagtttta tttttgtata aaagaaaatg
+      661 gtgattatta taaccaaaaa tattaatgct ttactttgcc aaaagtaata cattatagca
+      721 gaagggatta caatcgtaaa aacgattatg taatccctaa aattaaattt catattaatg
+      781 ataactttag taacccaaat cattaaaaag atttgtaggc ctgcaaacgg aaataaatta
+      841 atatcatcca tatcttacac actttctagg gttatattta ctcgtatagt ttagtcagtt
+      901 cttctggcac ttctggttcg tcaaagtaag aggcacatac actatctcct gctacagtac
+      961 caacaaattc caagattgta gtaaaaattt ttataaataa attaaaaatg ttttccatga
+     1021 ttaatatcct ccttagggaa aaagatgggt agtaacgtta aagattctaa aattataccg
+     1081 aataaaataa gtttattaat tggttctttt gttactaatg aaataactac tataatacta
+     1141 tataaaaata tggagagtat tttttttcgc tttacaagac gtttagg
+//

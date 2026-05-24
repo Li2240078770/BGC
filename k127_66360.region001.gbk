@@ -1,0 +1,152 @@
+LOCUS       k127_66360              1077 bp    DNA              UNK 01-JAN-1980
+DEFINITION  k127_66360 flag=1 multi=3.0000 len=1077.
+ACCESSION   k127_66360
+VERSION     k127_66360
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  .
+            .
+COMMENT     ##antiSMASH-Data-START##
+            Version     :: 8.0.4
+            Run date    :: 2025-10-16 01:05:46
+            NOTE :: This is a single region extracted from a larger record!
+            Orig. start :: 0
+            Orig. end   :: 1077
+            ##antiSMASH-Data-END##
+FEATURES             Location/Qualifiers
+     region          1..1077
+                     /candidate_cluster_numbers="1"
+                     /contig_edge="True"
+                     /product="RRE-containing"
+                     /region_number="1"
+                     /rules="minimum(1, [Bottromycin_Methyltransferase_RRE,
+                     Cyanobactin_D_RRE, Cytolysin_C_RRE, Goadsporin_CD_RRE,
+                     Heterocycloanthracin_C_RRE, Lanthipeptide_LanB_RRE,
+                     Lasso_Fused_RRE, Mycofactocin_RRE, NHLP_CD_RRE,
+                     Other_Sactipeptide_rSAM_RRE, Pantocin_Microcin_RRE,
+                     Plantazolicin_C_RRE, PlpY_RRE, PqqD_RRE,
+                     Proteusin_Epimerase_RRE, Proteusin_Methyltransferase_RRE,
+                     Quinohemoprotein_rSAM_RRE, Ranthipeptide_rSAM_RRE,
+                     Stand_Alone_Lasso_RRE, Streptide_RRE, Subtilosin_rSAM_RRE,
+                     Thiaglutamate_B_RRE, Thiaglutamate_G_RRE,
+                     Thiaglutamate_I_RRE, Thiopeptide_F_RRE, Thuricin_rSAM_RRE,
+                     Thurincin_rSAM_RRE, Trifolitoxin_RRE])"
+                     /tool="antismash"
+     cand_cluster    1..1077
+                     /candidate_cluster_number="1"
+                     /contig_edge="True"
+                     /detection_rules="minimum(1,
+                     [Bottromycin_Methyltransferase_RRE, Cyanobactin_D_RRE,
+                     Cytolysin_C_RRE, Goadsporin_CD_RRE,
+                     Heterocycloanthracin_C_RRE, Lanthipeptide_LanB_RRE,
+                     Lasso_Fused_RRE, Mycofactocin_RRE, NHLP_CD_RRE,
+                     Other_Sactipeptide_rSAM_RRE, Pantocin_Microcin_RRE,
+                     Plantazolicin_C_RRE, PlpY_RRE, PqqD_RRE,
+                     Proteusin_Epimerase_RRE, Proteusin_Methyltransferase_RRE,
+                     Quinohemoprotein_rSAM_RRE, Ranthipeptide_rSAM_RRE,
+                     Stand_Alone_Lasso_RRE, Streptide_RRE, Subtilosin_rSAM_RRE,
+                     Thiaglutamate_B_RRE, Thiaglutamate_G_RRE,
+                     Thiaglutamate_I_RRE, Thiopeptide_F_RRE, Thuricin_rSAM_RRE,
+                     Thurincin_rSAM_RRE, Trifolitoxin_RRE])"
+                     /kind="single"
+                     /product="RRE-containing"
+                     /protoclusters="1"
+                     /tool="antismash"
+     protocluster    1..1077
+                     /aStool="rule-based-clusters"
+                     /category="RiPP"
+                     /contig_edge="True"
+                     /core_location="[2:737](-)"
+                     /cutoff="10000"
+                     /detection_rule="minimum(1,
+                     [Bottromycin_Methyltransferase_RRE, Cyanobactin_D_RRE,
+                     Cytolysin_C_RRE, Goadsporin_CD_RRE,
+                     Heterocycloanthracin_C_RRE, Lanthipeptide_LanB_RRE,
+                     Lasso_Fused_RRE, Mycofactocin_RRE, NHLP_CD_RRE,
+                     Other_Sactipeptide_rSAM_RRE, Pantocin_Microcin_RRE,
+                     Plantazolicin_C_RRE, PlpY_RRE, PqqD_RRE,
+                     Proteusin_Epimerase_RRE, Proteusin_Methyltransferase_RRE,
+                     Quinohemoprotein_rSAM_RRE, Ranthipeptide_rSAM_RRE,
+                     Stand_Alone_Lasso_RRE, Streptide_RRE, Subtilosin_rSAM_RRE,
+                     Thiaglutamate_B_RRE, Thiaglutamate_G_RRE,
+                     Thiaglutamate_I_RRE, Thiopeptide_F_RRE, Thuricin_rSAM_RRE,
+                     Thurincin_rSAM_RRE, Trifolitoxin_RRE])"
+                     /neighbourhood="10000"
+                     /product="RRE-containing"
+                     /protocluster_number="1"
+                     /tool="antismash"
+     proto_core      complement(3..737)
+                     /aStool="rule-based-clusters"
+                     /tool="antismash"
+                     /cutoff="10000"
+                     /detection_rule="minimum(1,
+                     [Bottromycin_Methyltransferase_RRE, Cyanobactin_D_RRE,
+                     Cytolysin_C_RRE, Goadsporin_CD_RRE,
+                     Heterocycloanthracin_C_RRE, Lanthipeptide_LanB_RRE,
+                     Lasso_Fused_RRE, Mycofactocin_RRE, NHLP_CD_RRE,
+                     Other_Sactipeptide_rSAM_RRE, Pantocin_Microcin_RRE,
+                     Plantazolicin_C_RRE, PlpY_RRE, PqqD_RRE,
+                     Proteusin_Epimerase_RRE, Proteusin_Methyltransferase_RRE,
+                     Quinohemoprotein_rSAM_RRE, Ranthipeptide_rSAM_RRE,
+                     Stand_Alone_Lasso_RRE, Streptide_RRE, Subtilosin_rSAM_RRE,
+                     Thiaglutamate_B_RRE, Thiaglutamate_G_RRE,
+                     Thiaglutamate_I_RRE, Thiopeptide_F_RRE, Thuricin_rSAM_RRE,
+                     Thurincin_rSAM_RRE, Trifolitoxin_RRE])"
+                     /neighbourhood="10000"
+                     /product="RRE-containing"
+                     /protocluster_number="1"
+     CDS             complement(3..737)
+                     /gene_functions="biosynthetic (rule-based-clusters)
+                     RRE-containing: Quinohemoprotein_rSAM_RRE"
+                     /gene_functions="biosynthetic-additional
+                     (rule-based-clusters) PTHR43273"
+                     /gene_functions="biosynthetic-additional
+                     (rule-based-clusters) PF04055"
+                     /gene_functions="biosynthetic-additional
+                     (rule-based-clusters) Fer4_12"
+                     /gene_functions="biosynthetic-additional
+                     (rule-based-clusters) QueE"
+                     /gene_kind="biosynthetic"
+                     /locus_tag="ctg259_1"
+                     /sec_met_domain="Quinohemoprotein_rSAM_RRE (E-value:
+                     3.2e-30, bitscore: 91.4, seeds: 15, tool:
+                     rule-based-clusters)"
+                     /sec_met_domain="PTHR43273 (E-value: 3.4e-42, bitscore:
+                     131.8, seeds: 35, tool: rule-based-clusters)"
+                     /sec_met_domain="PF04055 (E-value: 1.2e-15, bitscore: 45.4,
+                     seeds: 518, tool: rule-based-clusters)"
+                     /sec_met_domain="Fer4_12 (E-value: 9.3e-18, bitscore: 52.0,
+                     seeds: 84, tool: rule-based-clusters)"
+                     /sec_met_domain="QueE (E-value: 3.5e-09, bitscore: 23.5,
+                     seeds: 32, tool: rule-based-clusters)"
+                     /transl_table=11
+                     /translation="MGALLNLVERNLHEVQVDADRMLFHIPSSSLFTADAVTGSIIDTL
+                     RQQGCSAEALMQRLGQQFASDDIQDTLRELIALELVSDGSPLTPEIALKQVQRTALNTV
+                     VLNVNTGCNLSCTYCYKEDLDKPSAGKKMSTATAEASVEMLLKESPDEARYSVVFFGGE
+                     PLSNRPLIEHMVAYCERRFAEAGKQVEFIMTTNATLLTEEIIDWLDAHRFGLSISIDGP
+                     KTVHDRNRITVGGQGTYDVVRRK"
+     CDS             complement(787..1077)
+                     /locus_tag="ctg259_2"
+                     /transl_table=11
+                     /translation="MKDGSGQPLRIGYLPASWKVEPFNERAVEDEDVRFAGQMQADGVF
+                     VPGGAGPNPARKMMTNNAGNLKVIATLADGGQRGEGHMFVTVQRWNNPPLP"
+ORIGIN
+        1 gccttgcgcc gcaccacgtc ataggtgccc tgcccgccca ccgtgatgcg gttgcggtca
+       61 tgcacggtct tcgggccgtc gatgctgatc gacaggccga agcggtgggc gtctagccag
+      121 tcgatgatct cttcggtcag cagggtcgcg ttggtggtca tgatgaactc cacctgcttg
+      181 ccagcctcgg cgaagcgccg ctcgcaatag gcgaccatgt gctcgatcag cggccggttg
+      241 gacagcggct caccgccgaa gaacaccacg ctgtagcgtg cttcgtcggg tgattccttg
+      301 agcagcatct ccaccgaggc ttcggcggtg gcggtgctca tcttcttgcc cgcggacggt
+      361 ttgtccaggt cttccttgta gcagtaggtg cagctgaggt tgcagccggt gttgacgttg
+      421 agcaccacgg tgttcagcgc cgtgcgctgg acctgcttga gggcgatttc cggagtcagc
+      481 ggcgaaccgt cgctgaccag ctccagcgcg atcagctcgc gcaaggtgtc ctggatatcg
+      541 tcgctggcaa actgctggcc aaggcgctgc atcagcgcct cggccgagca gccttgctgg
+      601 cgcagggtgt cgatgatgct gccggtcacc gcgtcggcgg tgaacagcga actgctgggg
+      661 atatggaaca gcatgcggtc ggcatcgacc tgcacttcgt gcaggttgcg ttcgaccagg
+      721 ttcagtagcg cgcccatggc gacctcccga taatcgatcc gttggcaaaa ccgttacacc
+      781 ccgcccttac ggcagcggcg ggttgttcca acgctgaacg gtgacgaaca tgtggccttc
+      841 accacgctga ccgccatctg ccaaggtggc gatgaccttc aggttgccgg cgttgttggt
+      901 catcatcttg cgcgccgggt tcggcccggc cccgcctggc acgaacaccc cgtcggcctg
+      961 catctgcccg gcgaacctga catcttcgtc ctcgaccgca cgctcgttga atggctcgac
+     1021 cttccagctg gccggcaggt agccgatgcg cagcggctgg ccactgccat ccttgcc
+//

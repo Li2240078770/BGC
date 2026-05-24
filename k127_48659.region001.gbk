@@ -1,0 +1,253 @@
+LOCUS       k127_48659              3387 bp    DNA              UNK 01-JAN-1980
+DEFINITION  k127_48659 flag=0 multi=13.0000 len=3387.
+ACCESSION   k127_48659
+VERSION     k127_48659
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  .
+            .
+COMMENT     ##antiSMASH-Data-START##
+            Version     :: 8.0.4
+            Run date    :: 2025-10-15 11:38:06
+            NOTE :: This is a single region extracted from a larger record!
+            Orig. start :: 0
+            Orig. end   :: 3387
+            ##antiSMASH-Data-END##
+FEATURES             Location/Qualifiers
+     region          1..3387
+                     /candidate_cluster_numbers="1"
+                     /contig_edge="True"
+                     /product="T1PKS"
+                     /region_number="1"
+                     /rules="cds(PKS_AT and (PKS_KS or ene_KS or mod_KS or
+                     hyb_KS or itr_KS or tra_KS))"
+                     /tool="antismash"
+     cand_cluster    1..3387
+                     /candidate_cluster_number="1"
+                     /contig_edge="True"
+                     /detection_rules="cds(PKS_AT and (PKS_KS or ene_KS or
+                     mod_KS or hyb_KS or itr_KS or tra_KS))"
+                     /kind="single"
+                     /product="T1PKS"
+                     /protoclusters="1"
+                     /tool="antismash"
+     protocluster    1..3387
+                     /aStool="rule-based-clusters"
+                     /category="PKS"
+                     /contig_edge="True"
+                     /core_location="[12:3387](-)"
+                     /cutoff="20000"
+                     /detection_rule="cds(PKS_AT and (PKS_KS or ene_KS or mod_KS
+                     or hyb_KS or itr_KS or tra_KS))"
+                     /neighbourhood="20000"
+                     /product="T1PKS"
+                     /protocluster_number="1"
+                     /tool="antismash"
+     proto_core      complement(13..3387)
+                     /aStool="rule-based-clusters"
+                     /tool="antismash"
+                     /cutoff="20000"
+                     /detection_rule="cds(PKS_AT and (PKS_KS or ene_KS or mod_KS
+                     or hyb_KS or itr_KS or tra_KS))"
+                     /neighbourhood="20000"
+                     /product="T1PKS"
+                     /protocluster_number="1"
+     CDS             complement(13..3387)
+                     /NRPS_PKS="Domain: PKS_AT (178-475). E-value: 1.9e-70.
+                     Score: 229.5. Matches aSDomain:
+                     nrpspksdomains_ctg812_1_PKS_AT.1"
+                     /NRPS_PKS="Domain: PKS_PP (655-728). E-value: 5.9e-09.
+                     Score: 28.2. Matches aSDomain:
+                     nrpspksdomains_ctg812_1_PKS_PP.1"
+                     /NRPS_PKS="Domain: Thioesterase (854-1018). E-value:
+                     6.1e-22. Score: 71.1. Matches aSDomain:
+                     nrpspksdomains_ctg812_1_Thioesterase.1"
+                     /gene_functions="biosynthetic (rule-based-clusters) T1PKS:
+                     PKS_KS"
+                     /gene_functions="biosynthetic (rule-based-clusters) T1PKS:
+                     PKS_AT"
+                     /gene_functions="biosynthetic-additional
+                     (rule-based-clusters) PP-binding"
+                     /gene_functions="biosynthetic-additional
+                     (rule-based-clusters) Thioesterase"
+                     /gene_functions="biosynthetic-additional
+                     (rule-based-clusters) Abhydrolase_6"
+                     /gene_kind="biosynthetic"
+                     /locus_tag="ctg812_1"
+                     /sec_met_domain="PKS_KS (E-value: 1e-23, bitscore: 70.0,
+                     seeds: 2284, tool: rule-based-clusters)"
+                     /sec_met_domain="PKS_AT (E-value: 3.2e-72, bitscore: 229.5,
+                     seeds: 1682, tool: rule-based-clusters)"
+                     /sec_met_domain="PP-binding (E-value: 1e-09, bitscore:
+                     25.1, seeds: 164, tool: rule-based-clusters)"
+                     /sec_met_domain="Thioesterase (E-value: 2.4e-20, bitscore:
+                     59.8, seeds: 16, tool: rule-based-clusters)"
+                     /sec_met_domain="Abhydrolase_6 (E-value: 1.7e-10, bitscore:
+                     28.0, seeds: 455, tool: rule-based-clusters)"
+                     /transl_table=11
+                     /translation="MAGVVGLIKVIQAMRNDVIPANINYSAPNRYIDFEAERLQVVEDP
+                     RGWPEYSGRKVAGVSGFGFGGTNAHVVLTDYRGTPAEREQQLSTDTVALPVSGLLPSRR
+                     ARAAALLADFIEAEKPALVDVARTVARRNHSRSRAVVVASSTEEAVKRLRQVAEGKVSV
+                     GIAAADSPQVPGPVFVYSGFGSQHRKMAKDMIALSPQFTARLEELDKIVDFESGWSIMD
+                     IVNDDAQTYDTETAQVAITAIQIAVTDLLASFGVRPAGVMGMSMGEIAAAYAAGGISAE
+                     DAMVIACHRARLMGEGEASLSDAEQGAMAVVELSAEDIAALDGNIEPAVYTGPGMTTVG
+                     GPRQEVLDLVEKLDGEGKFARALNVKAAGHTSAVDPILGELHAAIAGMEAKPLHTPLFS
+                     SVDKGTVYRPGTTVHDEDYWLRMTRHSVYLQDATEAAFAAGHNQLVEISPNPVALMGLM
+                     STAFAVGKADAQLLYALKRKVDPTESLLDLLSKLYVAGMPVDFGAVFGSGARVEAPYTQ
+                     FNRQRFWTNARPSAGVSGLPGARVNLPEGKVAFSTNADQAPSALAIVEAAAEAVKPGAR
+                     IIATEEHADLPPHGEVTTVVNQSIGGMSVAVYAVRGAQTELVAEGFASALDLGAAPIPG
+                     VAEVPESAPAATEEVDAVRWDPTEETVEDRLALIVSESMGYDVSDLPRELPLIDLGLDS
+                     LMGMRIKNRVENDFQIPPLQVQALRDASLADVIAMVEEAVAGGNVDTSEIASEDTPAPE
+                     EDEPGQGVGVAPRDASERMVFGTWATFTGKAAAGVTSALPKISDEVASNIAERLTERAG
+                     IEVTTQQVHEAESLESLADLVREGLETEVEGNIRVLREADGPAVFMFHPAGGTTVVYQP
+                     LTRRLPEDVAVYGVERIEGSLEERAKVYVEDILHYARGRKVVLGGWSFGGALAYEVAYQ
+                     LHKRTQDSVEVAFIALLDTTQPSHPAPDTPEETRARWERYAAFAKKTYGLDFEPPYEML
+                     ETMGEEALMTMLAEFLATTDASEHGLAAGVLEHQRASFVDNQILAKIDFHRWADVTVPV
+                     LLFRSERMHDGAIELEPRYAEIDPDGGWGVIVKDLEIVQLQGDHLAVPDEPAIGIVGKH
+                     MNEWIEEKVRGGQADNR"
+     aSDomain        complement(334..825)
+                     /aSDomain="Thioesterase"
+                     /aSTool="nrps_pks_domains"
+                     /database="nrpspksdomains.hmm"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksdomains_ctg812_1_Thioesterase.1"
+                     /evalue="6.10E-22"
+                     /label="ctg812_1_Thioesterase.1"
+                     /locus_tag="ctg812_1"
+                     /protein_end="1018"
+                     /protein_start="854"
+                     /score="71.1"
+                     /tool="antismash"
+                     /translation="AVFMFHPAGGTTVVYQPLTRRLPEDVAVYGVERIEGSLEERAKVY
+                     VEDILHYARGRKVVLGGWSFGGALAYEVAYQLHKRTQDSVEVAFIALLDTTQPSHPAPD
+                     TPEETRARWERYAAFAKKTYGLDFEPPYEMLETMGEEALMTMLAEFLATTDASEHGLAA
+                     G"
+     aSModule        complement(334..2853)
+                     /complete
+                     /domains="nrpspksdomains_ctg812_1_PKS_AT.1"
+                     /domains="nrpspksdomains_ctg812_1_PKS_PP.1"
+                     /domains="nrpspksdomains_ctg812_1_Thioesterase.1"
+                     /final_module
+                     /locus_tags="ctg812_1"
+                     /starter_module
+                     /tool="antismash"
+                     /type="pks"
+     CDS_motif       complement(595..654)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg812_1_0002"
+                     /evalue="7.30E-10"
+                     /label="NRPS-te1"
+                     /locus_tag="ctg812_1"
+                     /protein_end="931"
+                     /protein_start="911"
+                     /score="31.3"
+                     /tool="antismash"
+                     /translation="VVLGGWSFGGALAYEVAYQL"
+     aSDomain        complement(1204..1422)
+                     /aSDomain="PKS_PP"
+                     /aSTool="nrps_pks_domains"
+                     /database="nrpspksdomains.hmm"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksdomains_ctg812_1_PKS_PP.1"
+                     /evalue="5.90E-09"
+                     /label="ctg812_1_PKS_PP.1"
+                     /locus_tag="ctg812_1"
+                     /protein_end="728"
+                     /protein_start="655"
+                     /score="28.2"
+                     /tool="antismash"
+                     /translation="DPTEETVEDRLALIVSESMGYDVSDLPRELPLIDLGLDSLMGMRI
+                     KNRVENDFQIPPLQVQALRDASLADVIA"
+     aSDomain        complement(1963..2853)
+                     /aSDomain="PKS_AT"
+                     /aSTool="nrps_pks_domains"
+                     /database="nrpspksdomains.hmm"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksdomains_ctg812_1_PKS_AT.1"
+                     /evalue="1.90E-70"
+                     /label="ctg812_1_PKS_AT.1"
+                     /locus_tag="ctg812_1"
+                     /protein_end="475"
+                     /protein_start="178"
+                     /score="229.5"
+                     /tool="antismash"
+                     /translation="VYSGFGSQHRKMAKDMIALSPQFTARLEELDKIVDFESGWSIMDI
+                     VNDDAQTYDTETAQVAITAIQIAVTDLLASFGVRPAGVMGMSMGEIAAAYAAGGISAED
+                     AMVIACHRARLMGEGEASLSDAEQGAMAVVELSAEDIAALDGNIEPAVYTGPGMTTVGG
+                     PRQEVLDLVEKLDGEGKFARALNVKAAGHTSAVDPILGELHAAIAGMEAKPLHTPLFSS
+                     VDKGTVYRPGTTVHDEDYWLRMTRHSVYLQDATEAAFAAGHNQLVEISPNPVALMGLMS
+                     TAFAVGKADAQLLYAL"
+     CDS_motif       complement(2515..2625)
+                     /aSTool="nrps_pks_domains"
+                     /database="abmotifs"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksmotif_ctg812_1_0001"
+                     /evalue="1.10E-10"
+                     /label="PKSI-AT-mM_m3"
+                     /locus_tag="ctg812_1"
+                     /protein_end="291"
+                     /protein_start="254"
+                     /score="33.9"
+                     /tool="antismash"
+                     /translation="GVRPAGVMGMSMGEIAAAYAAGGISAEDAMVIACHRA"
+ORIGIN
+        1 tcagcgagtt tctcagcggt tgtctgcttg gccgccacgt accttctcct cgatccattc
+       61 gttcatatgc ttgcccacga tgccgatggc cggctcgtcc ggtactgcaa ggtgatcgcc
+      121 ttgcagctgc acaatttcta gatccttaac gataactccc caacctccgt cggggtcaat
+      181 ctcagcgtag cgcggctcca gctcaatcgc accgtcatgc atgcgctcgg agcggaaaag
+      241 cagaaccggc acggtcacat cggcccagcg gtggaagtca atcttggcca gaatctggtt
+      301 atccacaaag gaggcacgct ggtgctctag cacgcccgcg gctaggccgt gctcggaggc
+      361 gtcggtagta gcgaggaact ccgccaacat ggtcatgagc gcctcctcgc ccatggtctc
+      421 gagcatctcg tacggcggtt caaagtccag cccgtaggtc ttcttggcaa aggccgcgta
+      481 gcgctcccag cgagcacggg tttcctccgg ggtatccggg gccgggtggg atggctgggt
+      541 ggtatctagc agcgcaataa acgccacctc taccgagtcc tgggtgcgct tgtgcaactg
+      601 gtaggccacc tcgtaggcca gcgcgccacc gaaggaccaa ccgccgagca cgaccttgcg
+      661 gccacgagcg tagtgcagga tgtcctcgac atataccttg gctcgctcct ctagcgaacc
+      721 ctcgatgcgc tcgactccgt agacagccac atcctcgggc aggcggcggg tcagtggctg
+      781 gtagaccacc gtggtgccac cggctgggtg gaacatgaat acagcgggac cgtcggcctc
+      841 gcgcagcacg cggatattgc cctctacctc ggtctctagt ccctcacgga ccaagtcagc
+      901 caggctctcc aaggactcag cctcgtggac ctgctgggta gtgacttcga tgcctgcacg
+      961 ttcggtaagg cgctcggcaa tgttgctagc aacctcgtcg cttatcttgg gcagtgcaga
+     1021 ggtcactccc gccgcggcct tgccggtaaa ggtagcccac gtgccaaaga ccatgcgctc
+     1081 ggaggcatcg cgcggggcaa cacccacgcc ctggcccggc tcatcttctt ctggcgcagg
+     1141 agtgtcctcg gaagcaatct cgctggtatc tacgttaccg ccggctacgg cctcttccac
+     1201 catggcaatg acgtccgcca gggaggcgtc gcgcagcgcc tgcacctgca gcggcggaat
+     1261 ctggaagtca ttttccacgc gattcttaat gcgcataccc atcagggaat ccaagcccaa
+     1321 gtcaatgagc ggcagctctc gcggcaggtc ggatacgtca tagcccatgg actcagaaac
+     1381 gatgagcgcg aggcggtcct ccacggtttc ctccgtggga tcccagcgca cggcatcgac
+     1441 ttcttccgtc gctgcaggcg cgctttcagg cacttcggcc acgcctggaa taggcgccgc
+     1501 gcccaaatcc aaagcggagg caaagccttc cgccaccagc tctgtctgtg caccacgaac
+     1561 agcgtagaca gccacggaca taccgccgat ggactgattt accaccgtgg tgacctcgcc
+     1621 gtgcggtggc aaatcggcgt gttcctcggt ggcgatgatg cgtgctcctg gcttgacggc
+     1681 ctcggccgca gcctcgacga tggccagggc ggatggcgct tggtccgcat tggtggagaa
+     1741 ggcaaccttg ccctcgggca ggttaacgcg tgcgcccggc aggccagaaa cgccggccga
+     1801 tggacgggca ttggtccaga aacgttggcg gttgaactgg gtataggggg cctctacgcg
+     1861 tgcgccagag ccaaagaccg caccgaagtc caccggcatg ccggcgacat agagcttgct
+     1921 gagcaagtcg aggagagact cggtgggatc taccttgcgc tttagggcat acagcagttg
+     1981 cgcatcggcc ttgcctaccg caaaggcggt ggacatgagc cccatgagcg caaccgggtt
+     2041 tggcgagatt tctaccagct ggttgtgccc ggcagcgaag gctgcctcgg tggcatcttg
+     2101 caggtagacc gagtggcggg tcatgcgcag ccagtaatcc tcatcatgca cggtggttcc
+     2161 aggacgatag accgtgccct tatcgacgga ggaaaatagc ggggtgtgca gcggcttggc
+     2221 ttccatacct gcgatggcag catgcaactc tcccaggatg gggtctacgg ccgaagtgtg
+     2281 cccggccgcc ttcacattga gagcgcgggc gaatttgccc tcgccatcga gcttttccac
+     2341 caagtccagc acctcttggc gcgggccgcc cacggtggtc attcctggac cggtgtacac
+     2401 ggcaggctcg atgtttccat caagcgcggc aatatcctcg gcagagagct caactacggc
+     2461 catggctcct tgttcggcat cgcttagcga cgcctcacct tcacccatca accgcgcgcg
+     2521 gtggcaggcg attaccatag cgtcctcggc ggaaataccg cccgcggcat aggccgctgc
+     2581 gatctcgccc atggacatgc ccatcacacc ggcagggcgc acaccaaagg aggccagcaa
+     2641 gtccgtcact gcaatctgga tagcagtaat ggctacctga gcagtctcgg tgtcatatgt
+     2701 ttgcgcatca tcgttgacaa tgtccatgat ggaccacccg gactcaaagt ccacgatttt
+     2761 atctagctct tccaagcgcg ccgtgaactg cggcgagagc gcaatcatgt ccttggccat
+     2821 cttgcgatgc tgggagccga aaccggagta cacaaatacc ggacccggca cctgcgggga
+     2881 atccgcagcg gcaattccca cggaaacctt gccctcggcc acctgacgca agcgcttgac
+     2941 tgcttcctcg gtggagctag ccaccacgac ggcgcgagag cgggagtgat tgcggcgggc
+     3001 gacggtacgg gcgacgtcga caagcgcggg cttttccgcc tcaatgaagt ccgccaacag
+     3061 ggccgcagcg cgtgcccggc gcgatggcaa gaggccagag accggcaacg cgaccgtgtc
+     3121 ggtggaaagc tgctgctcgc gctcggccgg ggtgccgcgg taatcggtga gcacgacgtg
+     3181 cgcattggtg ccaccaaagc caaaaccgga tacgccagcg accttgcggc cggagtattc
+     3241 gggccacccg cgcgggtcct cgactacttg caggcgttct gcttcgaaat cgatataacg
+     3301 gttcggcgcc gagtaattga tattcgccgg aatcacatca ttgcgcatgg cctggatgac
+     3361 cttgataagg cccaccacgc ccgcagc
+//

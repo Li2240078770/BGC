@@ -1,0 +1,110 @@
+LOCUS       k127_19645              1785 bp    DNA              UNK 01-JAN-1980
+DEFINITION  k127_19645 flag=1 multi=3.7467 len=1785.
+ACCESSION   k127_19645
+VERSION     k127_19645
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  .
+            .
+COMMENT     ##antiSMASH-Data-START##
+            Version     :: 8.0.4
+            Run date    :: 2025-10-16 16:41:49
+            NOTE :: This is a single region extracted from a larger record!
+            Orig. start :: 0
+            Orig. end   :: 1785
+            ##antiSMASH-Data-END##
+FEATURES             Location/Qualifiers
+     region          1..1785
+                     /candidate_cluster_numbers="1"
+                     /contig_edge="True"
+                     /product="terpene-precursor"
+                     /region_number="1"
+                     /rules="(PT_FPPS_like and not PT_HPP)"
+                     /tool="antismash"
+     cand_cluster    1..1785
+                     /candidate_cluster_number="1"
+                     /contig_edge="True"
+                     /detection_rules="(PT_FPPS_like and not PT_HPP)"
+                     /kind="single"
+                     /product="terpene-precursor"
+                     /protoclusters="1"
+                     /tool="antismash"
+     protocluster    1..1785
+                     /aStool="rule-based-clusters"
+                     /category="terpene"
+                     /contig_edge="True"
+                     /core_location="[159:999](-)"
+                     /cutoff="10000"
+                     /detection_rule="(PT_FPPS_like and not PT_HPP)"
+                     /neighbourhood="10000"
+                     /product="terpene-precursor"
+                     /protocluster_number="1"
+                     /tool="antismash"
+     proto_core      complement(160..999)
+                     /aStool="rule-based-clusters"
+                     /tool="antismash"
+                     /cutoff="10000"
+                     /detection_rule="(PT_FPPS_like and not PT_HPP)"
+                     /neighbourhood="10000"
+                     /product="terpene-precursor"
+                     /protocluster_number="1"
+     CDS             complement(1..132)
+                     /locus_tag="ctg2770_1"
+                     /transl_table=11
+                     /translation="MSFCEPRSCCLQTWWSRGLGDVYKRQGLEGAKQKAQELYQTALH"
+     CDS             complement(160..999)
+                     /gene_functions="biosynthetic (rule-based-clusters)
+                     terpene-precursor: PT_FPPS_like"
+                     /gene_kind="biosynthetic"
+                     /locus_tag="ctg2770_2"
+                     /sec_met_domain="PT_FPPS_like (E-value: 3.4e-67, bitscore:
+                     214.6, seeds: 145, tool: rule-based-clusters)"
+                     /transl_table=11
+                     /translation="MSYQFGTELKQVQDRINHFLANQFEEIDSYNAPLRDAMKYGLLLG
+                     GKRVRPFLVYATGKMLGAEMPALDYAAAAIESIHAYSLIHDDLPAMDNDELRRGQPTCH
+                     IAFDEATAILAGDALQTFAFEILTEAPSLSAEQKLQLVKVLAQASGVRGMCLGQSLDLI
+                     SEHKQVNLDVLELIHRNKTGALLTAALKLGFICSPHFENKELEQQLERYSQAIGLAFQV
+                     QDDILDIEGDSAEIGKPVGSDLGLDKSTYPKLLGLEGAKQKAQELYQTALHLSLIHI"
+     CDS             complement(1003..1245)
+                     /locus_tag="ctg2770_3"
+                     /transl_table=11
+                     /translation="MARKPANAEPDFETTLARLETIVTTLESGELPLEDALKEFENGIK
+                     LAQLGQERLQQAEQRIQILLQKSETAPLSDYQGDE"
+     CDS             1413..1784
+                     /locus_tag="ctg2770_4"
+                     /transl_table=11
+                     /translation="MKFIVKLFPEIMIKSETVRKRFAKILTSNIRNILQKYDEETAVVR
+                     HWDYIEVRSKNEANREELIVLLQRIPGIHHFLEVEEKPFTDLLHIFELTLADIAAQLEN
+                     KTFCVRVKRKGKHDFSSIEA"
+ORIGIN
+        1 atgtaaggca gtttgataga gttcttgtgc tttttgtttc gcaccctcta atccctgtct
+       61 cttatacaca tctccgagcc cacgagacca ccatgtctga agacaacaac tccttggctc
+      121 acagaacgac atggctacgc tccgactttc gtcgcagcgt cagatgtgta taagagacag
+      181 atgtaaggca gtttgataga gttcttgtgc tttttgtttc gcaccctcta atcctaacag
+      241 ctttggataa gtgcttttat ctaaacctaa atcagatccc accggtttac cgatttcggc
+      301 actgtcacct tcaatatcta aaatgtcatc ttgtacttgg aaagccagac caatagcttg
+      361 tgaataacgt tctagttgtt gctctaattc tttgttttca aagtgaggag aacagataaa
+      421 acccagtttt aatgcggctg ttagcaacgc accagttttg ttgcgatgaa taagctctaa
+      481 tacgtctaaa ttaacttgtt tgtgctctga aattaaatct aaactttgcc ctaaacacat
+      541 gcctcgtacg ccagatgctt gagccaatac tttcactaat tgcaattttt gttcagcaga
+      601 aagagaaggg gcttcagtaa gaatttcaaa ggcaaaagtt tgtaacgcat cgccagctaa
+      661 aatggcagtc gcttcatcaa aagcgatatg acaagttggt tgcccacgac gaagttcatc
+      721 gttgtccatg gcaggcaaat catcatggat taaagaataa gcgtgaatag attcaatggc
+      781 tgctgccgcg taatctaaag ctggcatttc tgcgcccagc attttccccg ttgcatagac
+      841 aaggaaaggg cgaacgcgtt tgccacctaa caataagcca tatttcatgg catcacgcaa
+      901 aggggcgtta taagagtcaa tttcttcaaa ttgattggct aagaaatgat taatgcgatc
+      961 ttgaacttgt ttgagttcag tgccgaattg ataactcatg gattattcgt ccccttgata
+     1021 atcacttaat ggggcagttt cgcttttttg taacaaaatt tgaatacgtt gttctgcttg
+     1081 ttgtaagcgt tcttggccaa gttgagctaa tttaatgcca ttttcaaatt ctttcagcgc
+     1141 atcttccaat ggtaattcac cgctttcaag tgttgtcaca atggtttcta atcgtgcaag
+     1201 tgttgtttca aaatcaggtt cagcatttgc tggtttacgc gccattaaat tatccttttc
+     1261 agatgaataa attgctccat attgtacttg atttttatag ggatgttaaa aacttatttc
+     1321 aaagtgcggt cagtttttcg tgagaatttg aactttgtgg gatctggaat ttagcgtaca
+     1381 atacggccat tttttattat tcactgatta ttatgaaatt tatcgttaaa ctttttcctg
+     1441 aaattatgat taaaagcgaa actgtgcgta agcgtttcgc aaaaattttg acctctaata
+     1501 tccgcaatat tttacaaaaa tatgatgaag aaacagcggt tgttcgtcat tgggattaca
+     1561 tcgaagtgcg gtcaaaaaat gaagcaaatc gtgaagagtt gattgtgctt ttacaacgta
+     1621 ttccagggat tcatcatttt ttagaagtgg aagaaaaacc gtttaccgat ttacttcata
+     1681 tctttgagtt gaccttagct gatattgctg ctcaactaga aaacaaaacc ttttgtgtac
+     1741 gtgtaaaacg caaagggaaa catgatttca gttccattga agcag
+//

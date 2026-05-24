@@ -1,0 +1,86 @@
+LOCUS       k127_33385              1133 bp    DNA              UNK 01-JAN-1980
+DEFINITION  k127_33385 flag=1 multi=3.0000 len=1133.
+ACCESSION   k127_33385
+VERSION     k127_33385
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  .
+            .
+COMMENT     ##antiSMASH-Data-START##
+            Version     :: 8.0.4
+            Run date    :: 2025-10-16 01:05:46
+            NOTE :: This is a single region extracted from a larger record!
+            Orig. start :: 0
+            Orig. end   :: 1133
+            ##antiSMASH-Data-END##
+FEATURES             Location/Qualifiers
+     region          1..1133
+                     /candidate_cluster_numbers="1"
+                     /contig_edge="True"
+                     /product="NI-siderophore"
+                     /region_number="1"
+                     /rules="IucA_IucC"
+                     /tool="antismash"
+     cand_cluster    1..1133
+                     /candidate_cluster_number="1"
+                     /contig_edge="True"
+                     /detection_rules="IucA_IucC"
+                     /kind="single"
+                     /product="NI-siderophore"
+                     /protoclusters="1"
+                     /tool="antismash"
+     protocluster    1..1133
+                     /aStool="rule-based-clusters"
+                     /category="other"
+                     /contig_edge="True"
+                     /core_location="[1:1132](+)"
+                     /cutoff="20000"
+                     /detection_rule="IucA_IucC"
+                     /neighbourhood="14000"
+                     /product="NI-siderophore"
+                     /protocluster_number="1"
+                     /tool="antismash"
+     proto_core      2..1132
+                     /aStool="rule-based-clusters"
+                     /tool="antismash"
+                     /cutoff="20000"
+                     /detection_rule="IucA_IucC"
+                     /neighbourhood="14000"
+                     /product="NI-siderophore"
+                     /protocluster_number="1"
+     CDS             2..1132
+                     /gene_functions="biosynthetic (rule-based-clusters)
+                     NI-siderophore: IucA_IucC"
+                     /gene_kind="biosynthetic"
+                     /locus_tag="ctg476_1"
+                     /sec_met_domain="IucA_IucC (E-value: 1.5e-67, bitscore:
+                     213.8, seeds: 168, tool: rule-based-clusters)"
+                     /transl_table=11
+                     /translation="MIRLPLRYFSPTQHHQYRFPAVLIHSDSDNIQALDFSQLVEKVLA
+                     KPSVKGGLSEETLTRFAGRVLESHSHTWQAIDIRHDWGNLRARPLNFAEAEQALLVGHA
+                     FHPAPKSHEPFNESEARRYLPDFASRFPLRWFALDRHFVTGDSLTHTLRDRLLRFAAES
+                     APELLHHFTDDCWLVPMHPWQAEHLLTQAWCQALVKRGALQDLGEAGARWLPTSSSRSL
+                     YSESNHDMIKFSLSVRLTNSMRTLSVKEVKRGMRLARLAQTPRWQTLQTRYPTMRVMQE
+                     DGWVGVLDDHGNVQEESLMALRVNLLFDTPQTQTNVLVSLTQAAPDGGDSLLAAAVKRL
+                     SQRLNLPLATAARCWVEAYCERVLLPLFSAEADYGLV"
+ORIGIN
+        1 ggctattcgt cttccgttac gctatttctc acccactcag catcaccagt atcgcttccc
+       61 cgccgttctt attcattccg atagcgacaa catacaagct cttgattttt cacaactggt
+      121 tgaaaaagtt ctggcaaaac cttcggtcaa aggcggcctg tcagaagaaa cactgacccg
+      181 cttcgccggg cgtgtactgg agagccatag ccatacctgg caggccattg atatccgcca
+      241 tgactggggc aatctgcgcg cccgcccgct gaactttgcc gaggcagaac aggcgctgtt
+      301 ggtgggacac gcgtttcacc cggcgccaaa atcacacgaa ccctttaacg agagcgaagc
+      361 ccgtcgctat ttgccggatt tcgcctcccg cttcccgctg cgctggtttg cgctcgaccg
+      421 ccatttcgtc accggcgaca gcctgacaca caccctgcgc gaccgcctgc tgcgctttgc
+      481 cgctgagagt gccccggagc tgctgcacca cttcaccgac gactgctggc tggtgccgat
+      541 gcacccgtgg caggccgaac atctgctcac ccaggcgtgg tgccaggcgc tggtgaagcg
+      601 cggtgcgctg caagacttag gcgaggccgg agcccgctgg ctgccgacca gctcatcgcg
+      661 ctcgctgtac agcgaaagca atcacgacat gatcaaattc tccctcagcg tgcgtctgac
+      721 caactcgatg cgcacgctgt cggtcaaaga ggtgaaacgc ggcatgcgcc tcgcgcgcct
+      781 ggcgcaaacc ccgcgctggc aaacgttgca gacccgctac ccgacgatgc gggtgatgca
+      841 ggaagacggc tgggtcggtg tgctggacga ccacggcaac gtgcaggaag agagcctgat
+      901 ggcgctgcgc gtcaacctgc tgtttgacac cccacagacc cagaccaacg ttctggtgag
+      961 cctgacccag gccgcgccag acgggggtga cagcctgctc gccgccgccg ttaagcgcct
+     1021 cagccagcgc ctgaatctgc cgctggcgac cgccgcccgc tgctgggtgg aagcctactg
+     1081 cgagcgcgtg ctgctgccgc tgttcagcgc cgaagcggac tacggcctgg tgc
+//

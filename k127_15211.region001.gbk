@@ -1,0 +1,113 @@
+LOCUS       k127_15211              1119 bp    DNA              UNK 01-JAN-1980
+DEFINITION  k127_15211 flag=1 multi=3.0000 len=1119.
+ACCESSION   k127_15211
+VERSION     k127_15211
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  .
+            .
+COMMENT     ##antiSMASH-Data-START##
+            Version     :: 8.0.4
+            Run date    :: 2025-10-16 02:59:10
+            NOTE :: This is a single region extracted from a larger record!
+            Orig. start :: 0
+            Orig. end   :: 1119
+            ##antiSMASH-Data-END##
+FEATURES             Location/Qualifiers
+     region          1..1119
+                     /candidate_cluster_numbers="1"
+                     /contig_edge="True"
+                     /product="RiPP-like"
+                     /region_number="1"
+                     /rules="(strepbact or Antimicrobial14 or Bacteriocin_IId or
+                     BacteriocIIc_cy or Bacteriocin_II or Bacteriocin_IIi or
+                     Lactococcin or Antimicrobial17 or Lactococcin_972 or
+                     Bacteriocin_IIc or LcnG-beta or Cloacin or Linocin_M18 or
+                     TIGR03651 or TIGR03693 or TIGR03601 or TIGR03795 or
+                     TIGR03975 or DUF692 or TIGR01193 or (YcaO or TIGR03604))"
+                     /tool="antismash"
+     cand_cluster    1..1119
+                     /candidate_cluster_number="1"
+                     /contig_edge="True"
+                     /detection_rules="(strepbact or Antimicrobial14 or
+                     Bacteriocin_IId or BacteriocIIc_cy or Bacteriocin_II or
+                     Bacteriocin_IIi or Lactococcin or Antimicrobial17 or
+                     Lactococcin_972 or Bacteriocin_IIc or LcnG-beta or Cloacin
+                     or Linocin_M18 or TIGR03651 or TIGR03693 or TIGR03601 or
+                     TIGR03795 or TIGR03975 or DUF692 or TIGR01193 or (YcaO or
+                     TIGR03604))"
+                     /kind="single"
+                     /product="RiPP-like"
+                     /protoclusters="1"
+                     /tool="antismash"
+     protocluster    1..1119
+                     /aStool="rule-based-clusters"
+                     /category="RiPP"
+                     /contig_edge="True"
+                     /core_location="[0:1077](-)"
+                     /cutoff="20000"
+                     /detection_rule="(strepbact or Antimicrobial14 or
+                     Bacteriocin_IId or BacteriocIIc_cy or Bacteriocin_II or
+                     Bacteriocin_IIi or Lactococcin or Antimicrobial17 or
+                     Lactococcin_972 or Bacteriocin_IIc or LcnG-beta or Cloacin
+                     or Linocin_M18 or TIGR03651 or TIGR03693 or TIGR03601 or
+                     TIGR03795 or TIGR03975 or DUF692 or TIGR01193 or (YcaO or
+                     TIGR03604))"
+                     /neighbourhood="5000"
+                     /product="RiPP-like"
+                     /protocluster_number="1"
+                     /tool="antismash"
+     proto_core      complement(1..1077)
+                     /aStool="rule-based-clusters"
+                     /tool="antismash"
+                     /cutoff="20000"
+                     /detection_rule="(strepbact or Antimicrobial14 or
+                     Bacteriocin_IId or BacteriocIIc_cy or Bacteriocin_II or
+                     Bacteriocin_IIi or Lactococcin or Antimicrobial17 or
+                     Lactococcin_972 or Bacteriocin_IIc or LcnG-beta or Cloacin
+                     or Linocin_M18 or TIGR03651 or TIGR03693 or TIGR03601 or
+                     TIGR03795 or TIGR03975 or DUF692 or TIGR01193 or (YcaO or
+                     TIGR03604))"
+                     /neighbourhood="5000"
+                     /product="RiPP-like"
+                     /protocluster_number="1"
+     CDS             complement(1..1077)
+                     /gene_functions="biosynthetic (rule-based-clusters)
+                     RiPP-like: TIGR01193"
+                     /gene_functions="biosynthetic-additional
+                     (rule-based-clusters) Peptidase_C39"
+                     /gene_kind="biosynthetic"
+                     /locus_tag="ctg2678_1"
+                     /sec_met_domain="Peptidase_C39 (E-value: 1.2e-46, bitscore:
+                     144.1, seeds: 36, tool: rule-based-clusters)"
+                     /sec_met_domain="TIGR01193 (E-value: 7.9e-168, bitscore:
+                     546.0, seeds: 5, tool: rule-based-clusters)"
+                     /transl_table=11
+                     /translation="MKFGKRHYRPQVDQMDCGVASLAMIFGYYGSYYSLAHLRELAKTT
+                     MDGTTALGLVKVAEEIGFETRAIKADMTLFDLPDLTFPFVAHVLKEGKLLHYYVVTGQD
+                     KDSIHIADPDPGVKLTKLPRERFAEEWTGVTLFMAPSPDYKPHKDQKNGLLSFIPILVK
+                     QRGLIANIVLATLLVTLINIVGSYYLQSIIDTYVPDQMHSTLGIISIGLVIVYILQQIL
+                     SYAQEYLLLVLGQRLSIDVILSYIKHVFHLPMSFFATRRTGEIVSRFTDANSIIDALAS
+                     TILSIFLDVSTVVIISLVLFSQNTNPFFMTLLALPIYTVIIFAFMKPFEKMNRDTMEAN
+                     AVLSSSIIEDINGIETIKS"
+ORIGIN
+        1 ggacttaata gtctcaatac cgttgatatc ctcgatgata gaggaagaca gaaccgcatt
+       61 ggcttccatg gtatcccgat tcatcttttc aaacggcttc ataaaggcaa agataatcac
+      121 tgtgtagata ggaagtgcca ataaagtcat gaaaaaggga ttggtatttt gtgaaaataa
+      181 aacaagagaa ataatgacaa ccgttgatac atctaggaaa atcgaaagaa tggtcgaagc
+      241 cagcgcatcg ataatactgt tagcatctgt aaaacgagac acgatttccc ctgtcctgcg
+      301 tgtcgcaaaa aaggacatag gcaggtgaaa aacatgcttg atataggata aaatcacgtc
+      361 aatcgacagg cgttgcccca aaacaagtaa gagatactcc tgagcgtaag ataagatctg
+      421 ctgaagaata taaacaatca ccagcccaat agaaataatc ccaagcgtcg aatgcatctg
+      481 atctggcaca taggtatcaa tgatagactg cagataataa gaacccacaa tgttaatcaa
+      541 ggtgaccaag agtgttgcca aaacgatatt ggcaatcaag ccacgctgct tcactaatat
+      601 agggataaaa gagagcagac cattcttttg atccttatga ggcttgtagt ctggactagg
+      661 tgccataaac agagtcactc ctgtccattc ttccgcaaaa cgctcacgtg gcagtttggt
+      721 caatttcacc ccaggatctg gatcggcaat atgaatgcta tccttatcct gcccagtcac
+      781 cacatagtag tggagcaatt ttccttcctt aagcacatgg gcaacaaaag gaaaagtcaa
+      841 atctggcaag tcaaaaagcg tcatatccgc cttgattgct cgcgtctcaa agccaatctc
+      901 ctctgccacc ttgaccaagc ccaaagccgt cgtcccatcc atggtcgtct tggccaattc
+      961 tctcaagtga gccaaagaat aataactacc atagtagcca aaaatcatgg ctaatgaagc
+     1021 tacaccgcag tccatctgat ccacctgcgg acgatagtga cgtttcccaa atttcatctt
+     1081 catctccttt ttcctaatac tcaatgaaaa tcaaagagc
+//
